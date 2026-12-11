@@ -8,7 +8,7 @@
         "category": "extension",
         "icon": "hjlarry/packages/mcp-server/_assets/icon.svg",
         "index_id": "hjlarry___mcp-server",
-        "install_count": 53179,
+        "install_count": 53204,
         "label": {
             "en_US": "MCP server"
         },
@@ -47,7 +47,7 @@
         "category": "extension",
         "icon": "langgenius/packages/oaicompat_dify_app/_assets/icon.svg",
         "index_id": "langgenius___oaicompat_dify_app",
-        "install_count": 52414,
+        "install_count": 52557,
         "label": {
             "en_US": "OpenAI Compatible Dify App",
             "ja_JP": "OpenAI Compatible Dify App",
@@ -91,7 +91,7 @@
         "category": "extension",
         "icon": "langgenius/packages/oaicompat_dify_model/_assets/icon.svg",
         "index_id": "langgenius___oaicompat_dify_model",
-        "install_count": 20078,
+        "install_count": 20106,
         "label": {
             "en_US": "OpenAI Compatible Dify Models",
             "ja_JP": "OpenAI Compatible Dify Models",
@@ -133,7 +133,7 @@
         "category": "extension",
         "icon": "junjiem/packages/mcp_compat_dify_tools/_assets/icon.svg",
         "index_id": "junjiem___mcp_compat_dify_tools",
-        "install_count": 18851,
+        "install_count": 18859,
         "label": {
             "en_US": "MCP Compatible Dify Tools",
             "zh_Hans": "MCP Compatible Dify Tools"
@@ -172,7 +172,7 @@
         "category": "extension",
         "icon": "langgenius/packages/wecom-bot/_assets/icon.svg",
         "index_id": "langgenius___wecom-bot",
-        "install_count": 17282,
+        "install_count": 17349,
         "label": {
             "en_US": "WeCom Bot",
             "ja_JP": "WeCom Bot",
@@ -213,7 +213,7 @@
         "category": "extension",
         "icon": "svcvit/packages/artifacts/_assets/icon.svg",
         "index_id": "svcvit___artifacts",
-        "install_count": 15342,
+        "install_count": 15350,
         "label": {
             "en_US": "Artifacts"
         },
@@ -242,48 +242,6 @@
         "version_updated_at": "2025-04-23T13:01:06Z"
     },
     {
-        "badges": [],
-        "brief": {
-            "en_US": "link dify with wechat subscription account",
-            "ja_JP": "difyとウェチャットサブスクリプションアカウントを接続します",
-            "pt_BR": "link dify with wechat subscription account",
-            "zh_Hans": "连接dify与微信公众号"
-        },
-        "category": "extension",
-        "icon": "bikeread/packages/dify_wechat_plugin/_assets/icon.svg",
-        "index_id": "bikeread___dify_wechat_plugin",
-        "install_count": 15083,
-        "label": {
-            "en_US": "Wechat Subscription Account",
-            "ja_JP": "ウェチャットサブスクリプションアカウント",
-            "pt_BR": "Conta de Assinatura do Wechat",
-            "zh_Hans": "微信公众号对接助手"
-        },
-        "latest_package_identifier": "bikeread/dify_wechat_plugin:0.0.7@5cc6ad5eee5c46cd2ae7d93b4769258d78ef5c7853982763e0142d25e3f34194",
-        "latest_version": "0.0.7",
-        "name": "dify_wechat_plugin",
-        "org": "bikeread",
-        "plugin_id": "bikeread/dify_wechat_plugin",
-        "plugins": {
-            "agent_strategies": null,
-            "endpoints": [
-                "group/wechat_sub.yaml"
-            ],
-            "models": null,
-            "tools": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2025-07-17T03:26:58Z"
-    },
-    {
         "badges": [
             "partner"
         ],
@@ -296,7 +254,7 @@
         "category": "extension",
         "icon": "plutoless/packages/convoai/_assets/icon.svg",
         "index_id": "plutoless___convoai",
-        "install_count": 15079,
+        "install_count": 15206,
         "label": {
             "en_US": "Agora Conversational AI",
             "ja_JP": "Agora Conversational AI",
@@ -330,6 +288,48 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "link dify with wechat subscription account",
+            "ja_JP": "difyとウェチャットサブスクリプションアカウントを接続します",
+            "pt_BR": "link dify with wechat subscription account",
+            "zh_Hans": "连接dify与微信公众号"
+        },
+        "category": "extension",
+        "icon": "bikeread/packages/dify_wechat_plugin/_assets/icon.svg",
+        "index_id": "bikeread___dify_wechat_plugin",
+        "install_count": 15087,
+        "label": {
+            "en_US": "Wechat Subscription Account",
+            "ja_JP": "ウェチャットサブスクリプションアカウント",
+            "pt_BR": "Conta de Assinatura do Wechat",
+            "zh_Hans": "微信公众号对接助手"
+        },
+        "latest_package_identifier": "bikeread/dify_wechat_plugin:0.0.7@5cc6ad5eee5c46cd2ae7d93b4769258d78ef5c7853982763e0142d25e3f34194",
+        "latest_version": "0.0.7",
+        "name": "dify_wechat_plugin",
+        "org": "bikeread",
+        "plugin_id": "bikeread/dify_wechat_plugin",
+        "plugins": {
+            "agent_strategies": null,
+            "endpoints": [
+                "group/wechat_sub.yaml"
+            ],
+            "models": null,
+            "tools": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2025-07-17T03:26:58Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Trigger a dify app from webhook.",
             "pt_BR": "Acione um aplicativo dify a partir de um webhook.",
             "zh_Hans": "通过网络钩子触发dify应用程序。"
@@ -337,7 +337,7 @@
         "category": "extension",
         "icon": "perzeuss/packages/webhook/_assets/icon.svg",
         "index_id": "perzeuss___webhook",
-        "install_count": 12848,
+        "install_count": 12853,
         "label": {
             "en_US": "Webhook",
             "pt_BR": "Webhook",
@@ -378,7 +378,7 @@
         "category": "extension",
         "icon": "langgenius/packages/slack-bot/_assets/icon.svg",
         "index_id": "langgenius___slack-bot",
-        "install_count": 12423,
+        "install_count": 12431,
         "label": {
             "en_US": "Slack Bot",
             "ja_JP": "Slack Bot",
@@ -422,7 +422,7 @@
         "category": "extension",
         "icon": "kevintsai/packages/linebot/_assets/LINE_Brand_icon.png",
         "index_id": "kevintsai___linebot",
-        "install_count": 7443,
+        "install_count": 7458,
         "label": {
             "en_US": "Line Bot",
             "ja_JP": "Line Bot",
@@ -465,7 +465,7 @@
         "category": "extension",
         "icon": "leslie2046/packages/moderation/_assets/icon.png",
         "index_id": "leslie2046___moderation",
-        "install_count": 6580,
+        "install_count": 6612,
         "label": {
             "en_US": "Moderation",
             "ja_JP": "センシティブな内容の審査",
@@ -505,7 +505,7 @@
         "category": "extension",
         "icon": "yt-koike/packages/cron/_assets/icon.svg",
         "index_id": "yt-koike___cron",
-        "install_count": 4830,
+        "install_count": 4831,
         "label": {
             "en_US": "Cron"
         },
@@ -544,7 +544,7 @@
         "category": "extension",
         "icon": "langgenius/packages/llamacloud/_assets/icon.svg",
         "index_id": "langgenius___llamacloud",
-        "install_count": 4573,
+        "install_count": 4578,
         "label": {
             "en_US": "Llamacloud",
             "ja_JP": "Llamacloud",
@@ -586,7 +586,7 @@
         "category": "extension",
         "icon": "yeuoly/packages/waifu/_assets/waifu.gif",
         "index_id": "yeuoly___waifu",
-        "install_count": 4040,
+        "install_count": 4044,
         "label": {
             "en_US": "Waifu"
         },
@@ -623,7 +623,7 @@
         "category": "extension",
         "icon": "nacos/packages/a2a_server/_assets/icon.png",
         "index_id": "nacos___a2a_server",
-        "install_count": 3336,
+        "install_count": 3350,
         "label": {
             "en_US": "A2A Server",
             "zh_Hans": "A2A Server"
@@ -706,7 +706,7 @@
         "category": "extension",
         "icon": "anspire/packages/wecom-bot/_assets/icon.svg",
         "index_id": "anspire___wecom-bot",
-        "install_count": 2996,
+        "install_count": 3003,
         "label": {
             "en_US": "wecom-bot",
             "pt_BR": "wecom-bot",
@@ -749,7 +749,7 @@
         "category": "extension",
         "icon": "langgenius/packages/aws_bedrock_knowledge_base/_assets/icon.svg",
         "index_id": "langgenius___aws_bedrock_knowledge_base",
-        "install_count": 2845,
+        "install_count": 2849,
         "label": {
             "en_US": "Aws Bedrock Knowledge Base",
             "ja_JP": "Aws Bedrock Knowledge Base",
@@ -793,7 +793,7 @@
         "category": "extension",
         "icon": "bytedance_vikingdb/packages/vikingdb_knowledge_base/_assets/icon.svg",
         "index_id": "bytedance_vikingdb___vikingdb_knowledge_base",
-        "install_count": 2802,
+        "install_count": 2814,
         "label": {
             "en_US": "Vikingdb Knowledge Base",
             "ja_JP": "Vikingdb Knowledge Base",
@@ -836,7 +836,7 @@
         "category": "extension",
         "icon": "zoku-777/packages/dify_dsl_flowchart_export/_assets/icon.svg",
         "index_id": "zoku-777___dify_dsl_flowchart_export",
-        "install_count": 2516,
+        "install_count": 2520,
         "label": {
             "en_US": "Dify DSL Flowchart Convertor",
             "ja_JP": "DifyフローDSLフロチャート変換",
@@ -918,7 +918,7 @@
         "category": "extension",
         "icon": "langgenius/packages/badapple/_assets/icon.svg",
         "index_id": "langgenius___badapple",
-        "install_count": 1976,
+        "install_count": 1978,
         "label": {
             "en_US": "Bad Apple",
             "ja_JP": "Bad Apple",
@@ -1358,6 +1358,53 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Answer messages on iMessage, SMS, WhatsApp, WhatsApp Business, email, and Telegram with a Dify chat app, through Photon.",
+            "zh_Hans": "通过 Photon，用 Dify 聊天应用回复 iMessage、短信、WhatsApp、WhatsApp Business、电子邮件和 Telegram 上的消息。"
+        },
+        "category": "extension",
+        "icon": "photon-hq/packages/photon_bot/_assets/icon.svg",
+        "index_id": "photon-hq___photon_bot",
+        "install_count": 121,
+        "label": {
+            "en_US": "Photon Bot",
+            "zh_Hans": "Photon 机器人"
+        },
+        "latest_package_identifier": "photon-hq/photon_bot:0.1.4@80286cbb190831d9b34dbee3c4e5722a5bb972e0008b38c42e9b794849c0b818",
+        "latest_version": "0.1.4",
+        "name": "photon_bot",
+        "org": "photon-hq",
+        "plugin_id": "photon-hq/photon_bot",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": [
+                "group/photon_bot.yaml"
+            ],
+            "models": null,
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/photon-hq/dify",
+        "status": "active",
+        "tags": [
+            {
+                "name": "productivity"
+            },
+            {
+                "name": "social"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-11T08:20:14Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Connects Slack to a Dify agent for thread replies (optionally posting the first reply to the channel) and direct messages, with mrkdwn formatting, thread/DM conversation history and user list, configurable context scope, and optional usage channel restriction.",
             "ja_JP": "スレッド返信（初回返信をチャンネルにも投稿可）とダイレクトメッセージに対応したSlack向けDifyエージェント連携プラグイン。mrkdwn対応、スレッド/DM履歴・ユーザーリスト参照、文脈範囲の設定、任意の利用チャンネル制限に対応。",
             "pt_BR": "Conecta o Slack a um agente Dify para respostas em thread (opcionalmente postando a primeira resposta no canal) e mensagens diretas, com formatação mrkdwn, histórico de conversa em thread/DM e lista de usuários, escopo de contexto configurável, e restrição opcional de canais de uso.",
@@ -1405,53 +1452,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-09-26T01:46:12Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Answer messages on iMessage, SMS, WhatsApp, WhatsApp Business, email, and Telegram with a Dify chat app, through Photon.",
-            "zh_Hans": "通过 Photon，用 Dify 聊天应用回复 iMessage、短信、WhatsApp、WhatsApp Business、电子邮件和 Telegram 上的消息。"
-        },
-        "category": "extension",
-        "icon": "photon-hq/packages/photon_bot/_assets/icon.svg",
-        "index_id": "photon-hq___photon_bot",
-        "install_count": 111,
-        "label": {
-            "en_US": "Photon Bot",
-            "zh_Hans": "Photon 机器人"
-        },
-        "latest_package_identifier": "photon-hq/photon_bot:0.1.3@13bc6b9504b56aab6b09cdf62a478ed645babb499bae2b8f5344efadfbd2d102",
-        "latest_version": "0.1.3",
-        "name": "photon_bot",
-        "org": "photon-hq",
-        "plugin_id": "photon-hq/photon_bot",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": [
-                "group/photon_bot.yaml"
-            ],
-            "models": null,
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/photon-hq/dify",
-        "status": "active",
-        "tags": [
-            {
-                "name": "productivity"
-            },
-            {
-                "name": "social"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-12-08T08:36:33Z"
     },
     {
         "badges": [],
