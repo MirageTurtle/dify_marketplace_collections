@@ -8,13 +8,13 @@
         "category": "model",
         "icon": "langgenius/packages/deepseek/_assets/icon.svg",
         "index_id": "langgenius___deepseek",
-        "install_count": 2730165,
+        "install_count": 2768469,
         "label": {
             "en_US": "DeepSeek",
             "zh_Hans": "深度求索"
         },
-        "latest_package_identifier": "langgenius/deepseek:0.0.28@771ac435ac1b16e8b30802aa99b226668f591cad7c5cf36cf42eb559a86a008c",
-        "latest_version": "0.0.28",
+        "latest_package_identifier": "langgenius/deepseek:0.0.29@8aff4576395a45520e0637a2c46226c742e188a56ff3b85045357fbe551277d0",
+        "latest_version": "0.0.29",
         "name": "deepseek",
         "org": "langgenius",
         "plugin_id": "langgenius/deepseek",
@@ -37,7 +37,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-22T10:41:53Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [],
@@ -48,7 +48,7 @@
         "category": "model",
         "icon": "langgenius/packages/tongyi/_assets/icon.svg",
         "index_id": "langgenius___tongyi",
-        "install_count": 2261441,
+        "install_count": 2262585,
         "label": {
             "en_US": "Tongyi",
             "zh_Hans": "通义"
@@ -88,7 +88,7 @@
         "category": "model",
         "icon": "langgenius/packages/openai_api_compatible/_assets/icon.svg",
         "index_id": "langgenius___openai_api_compatible",
-        "install_count": 1809741,
+        "install_count": 1815194,
         "label": {
             "en_US": "OpenAI-API-compatible"
         },
@@ -127,7 +127,7 @@
         "category": "model",
         "icon": "langgenius/packages/volcengine_maas/_assets/icon.svg",
         "index_id": "langgenius___volcengine_maas",
-        "install_count": 1731067,
+        "install_count": 1736086,
         "label": {
             "en_US": "Volcengine Ark (Endpoint)",
             "zh_Hans": "火山方舟（接入点）"
@@ -169,7 +169,7 @@
         "category": "model",
         "icon": "langgenius/packages/openai/_assets/icon.svg",
         "index_id": "langgenius___openai",
-        "install_count": 1502028,
+        "install_count": 1503248,
         "label": {
             "en_US": "OpenAI"
         },
@@ -208,7 +208,7 @@
         "category": "model",
         "icon": "langgenius/packages/gemini/_assets/icon.svg",
         "index_id": "langgenius___gemini",
-        "install_count": 1140738,
+        "install_count": 1141357,
         "label": {
             "en_US": "Gemini"
         },
@@ -247,13 +247,13 @@
         "category": "model",
         "icon": "langgenius/packages/hunyuan/_assets/icon.svg",
         "index_id": "langgenius___hunyuan",
-        "install_count": 1121111,
+        "install_count": 1122555,
         "label": {
             "en_US": "Hunyuan",
             "zh_Hans": "腾讯混元"
         },
-        "latest_package_identifier": "langgenius/hunyuan:0.1.0@9a14b3d0059a701b1e402d4c72c3a38242d348e5b020a8149fb069487f8eeb3b",
-        "latest_version": "0.1.0",
+        "latest_package_identifier": "langgenius/hunyuan:0.1.1@aa35c855f412a05db9bba4f8511483fc8c440fcc91232d12319224c32fbb228e",
+        "latest_version": "0.1.1",
         "name": "hunyuan",
         "org": "langgenius",
         "plugin_id": "langgenius/hunyuan",
@@ -276,7 +276,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-27T02:08:06Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -286,7 +286,7 @@
         "category": "model",
         "icon": "langgenius/packages/ollama/_assets/icon.svg",
         "index_id": "langgenius___ollama",
-        "install_count": 1119826,
+        "install_count": 1120540,
         "label": {
             "en_US": "Ollama"
         },
@@ -327,7 +327,7 @@
         "category": "model",
         "icon": "langgenius/packages/siliconflow/_assets/icon.svg",
         "index_id": "langgenius___siliconflow",
-        "install_count": 970748,
+        "install_count": 972692,
         "label": {
             "en_US": "SiliconFlow",
             "zh_Hans": "硅基流动"
@@ -367,7 +367,7 @@
         "category": "model",
         "icon": "langgenius/packages/anthropic/_assets/icon.svg",
         "index_id": "langgenius___anthropic",
-        "install_count": 920217,
+        "install_count": 920753,
         "label": {
             "en_US": "Anthropic"
         },
@@ -405,12 +405,12 @@
         "category": "model",
         "icon": "langgenius/packages/azure_openai/_assets/icon.svg",
         "index_id": "langgenius___azure_openai",
-        "install_count": 391671,
+        "install_count": 397082,
         "label": {
             "en_US": "Azure OpenAI"
         },
-        "latest_package_identifier": "langgenius/azure_openai:0.0.75@c402890bac6992dabc66d50cbff653b7a7637837366c116c2cc4363c4a3b0833",
-        "latest_version": "0.0.75",
+        "latest_package_identifier": "langgenius/azure_openai:0.0.76@8a2bffc2071dfbf8cda668f66288a9df61a97aa61b0d01d872264ad8aa6e8fc7",
+        "latest_version": "0.0.76",
         "name": "azure_openai",
         "org": "langgenius",
         "plugin_id": "langgenius/azure_openai",
@@ -433,7 +433,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-12-09T02:20:10Z"
+        "version_updated_at": "2026-12-16T15:41:18Z"
     },
     {
         "badges": [],
@@ -444,7 +444,7 @@
         "category": "model",
         "icon": "langgenius/packages/minimax/_assets/icon.svg",
         "index_id": "langgenius___minimax",
-        "install_count": 374629,
+        "install_count": 375918,
         "label": {
             "en_US": "Minimax"
         },
@@ -482,7 +482,7 @@
         "category": "model",
         "icon": "langgenius/packages/xinference/_assets/icon.svg",
         "index_id": "langgenius___xinference",
-        "install_count": 364312,
+        "install_count": 365089,
         "label": {
             "en_US": "Xorbits Inference"
         },
@@ -523,7 +523,7 @@
         "category": "model",
         "icon": "langgenius/packages/openrouter/_assets/icon.svg",
         "index_id": "langgenius___openrouter",
-        "install_count": 358125,
+        "install_count": 358289,
         "label": {
             "en_US": "OpenRouter"
         },
@@ -562,7 +562,7 @@
         "category": "model",
         "icon": "langgenius/packages/zhipuai/_assets/icon.svg",
         "index_id": "langgenius___zhipuai",
-        "install_count": 255862,
+        "install_count": 256449,
         "label": {
             "en_US": "ZHIPU AI",
             "ja_JP": "ZHIPU AI",
@@ -603,12 +603,12 @@
         "category": "model",
         "icon": "langgenius/packages/jina/_assets/icon.svg",
         "index_id": "langgenius___jina",
-        "install_count": 233643,
+        "install_count": 239774,
         "label": {
             "en_US": "Jina"
         },
-        "latest_package_identifier": "langgenius/jina:0.0.25@ecc62c9b9ea05b52f24aca594684cec2a9e082304b226a9aa61be6d3c3a99e7d",
-        "latest_version": "0.0.25",
+        "latest_package_identifier": "langgenius/jina:0.0.26@97276329cc871ea70521a84f12445b46342c0a491e377fae772ac6f9e6d02770",
+        "latest_version": "0.0.26",
         "name": "jina",
         "org": "langgenius",
         "plugin_id": "langgenius/jina",
@@ -631,7 +631,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:00Z"
+        "version_updated_at": "2026-12-16T15:41:13Z"
     },
     {
         "badges": [],
@@ -642,12 +642,12 @@
         "category": "model",
         "icon": "langgenius/packages/huggingface_tei/_assets/icon.svg",
         "index_id": "langgenius___huggingface_tei",
-        "install_count": 175512,
+        "install_count": 176963,
         "label": {
             "en_US": "Text Embedding Inference"
         },
-        "latest_package_identifier": "langgenius/huggingface_tei:0.1.12@ff5ff3aee62a45034bd3e7451484a0147e7669316218141386c0cec8146d627e",
-        "latest_version": "0.1.12",
+        "latest_package_identifier": "langgenius/huggingface_tei:0.1.13@b36d832f25eb83f60090977bd26a479b7acd6dd4df96092d84e3d716ed201781",
+        "latest_version": "0.1.13",
         "name": "huggingface_tei",
         "org": "langgenius",
         "plugin_id": "langgenius/huggingface_tei",
@@ -670,7 +670,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:04Z"
+        "version_updated_at": "2026-12-16T15:41:16Z"
     },
     {
         "badges": [],
@@ -683,15 +683,15 @@
         "category": "model",
         "icon": "langgenius/packages/bedrock/_assets/icon.svg",
         "index_id": "langgenius___bedrock",
-        "install_count": 170996,
+        "install_count": 173551,
         "label": {
             "en_US": "Amazon Bedrock",
             "ja_JP": "Amazon Bedrock",
             "pt_BR": "Amazon Bedrock",
             "zh_Hans": "Amazon Bedrock"
         },
-        "latest_package_identifier": "langgenius/bedrock:0.0.96@27ea4e1619e92271552d834c1c2c91eff5f976425ce67a384156b5b1ff29e544",
-        "latest_version": "0.0.96",
+        "latest_package_identifier": "langgenius/bedrock:0.0.97@eb8dfde023147eb1057d7d1b4342879b0817dbab42ebdf4055bdf08e5b6c6af3",
+        "latest_version": "0.0.97",
         "name": "bedrock",
         "org": "langgenius",
         "plugin_id": "langgenius/bedrock",
@@ -714,7 +714,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-12-13T09:00:36Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -725,13 +725,13 @@
         "category": "model",
         "icon": "langgenius/packages/modelscope/_assets/icon.svg",
         "index_id": "langgenius___modelscope",
-        "install_count": 152605,
+        "install_count": 154187,
         "label": {
             "en_US": "ModelScope",
             "zh_Hans": "魔搭社区"
         },
-        "latest_package_identifier": "langgenius/modelscope:0.0.19@d8a2211ced98a43be6111d755859af026ad3c9d13ea77027c9e67842abf9f167",
-        "latest_version": "0.0.19",
+        "latest_package_identifier": "langgenius/modelscope:0.0.20@5b6d8ff69625d063a7115c16ce985f45aaa6ceaa31b02100271b50a95b559a7a",
+        "latest_version": "0.0.20",
         "name": "modelscope",
         "org": "langgenius",
         "plugin_id": "langgenius/modelscope",
@@ -754,7 +754,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:01Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [],
@@ -765,7 +765,7 @@
         "category": "model",
         "icon": "langgenius/packages/moonshot/_assets/icon.svg",
         "index_id": "langgenius___moonshot",
-        "install_count": 145818,
+        "install_count": 146063,
         "label": {
             "en_US": "Moonshot",
             "zh_Hans": "月之暗面"
@@ -804,7 +804,7 @@
         "category": "model",
         "icon": "langgenius/packages/vertex_ai/_assets/icon.svg",
         "index_id": "langgenius___vertex_ai",
-        "install_count": 140503,
+        "install_count": 140765,
         "label": {
             "en_US": "Vertex AI | Google Cloud Platform"
         },
@@ -845,7 +845,7 @@
         "category": "model",
         "icon": "yangyaofei/packages/vllm/_assets/vLLM-Logo.svg",
         "index_id": "yangyaofei___vllm",
-        "install_count": 133391,
+        "install_count": 133717,
         "label": {
             "en_US": "vllm",
             "ja_JP": "vllm",
@@ -886,7 +886,7 @@
         "category": "model",
         "icon": "langgenius/packages/x/_assets/icon.svg",
         "index_id": "langgenius___x",
-        "install_count": 130646,
+        "install_count": 130799,
         "label": {
             "en_US": "xAI"
         },
@@ -925,12 +925,12 @@
         "category": "model",
         "icon": "langgenius/packages/cohere/_assets/icon.svg",
         "index_id": "langgenius___cohere",
-        "install_count": 98634,
+        "install_count": 103002,
         "label": {
             "en_US": "Cohere"
         },
-        "latest_package_identifier": "langgenius/cohere:0.0.20@050b013b8791282f2c99e5ddd14baba5ef74e9823483562d6481749b9b32fb18",
-        "latest_version": "0.0.20",
+        "latest_package_identifier": "langgenius/cohere:0.0.21@a188fc1e50a6d0a62c7f9f365db394c89fadd813848cf8de2bf769f1ba859162",
+        "latest_version": "0.0.21",
         "name": "cohere",
         "org": "langgenius",
         "plugin_id": "langgenius/cohere",
@@ -953,7 +953,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:00Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -964,7 +964,7 @@
         "category": "model",
         "icon": "langgenius/packages/wenxin/_assets/icon.svg",
         "index_id": "langgenius___wenxin",
-        "install_count": 94508,
+        "install_count": 94760,
         "label": {
             "en_US": "ERNIE",
             "zh_Hans": "文心大模型"
@@ -1006,15 +1006,15 @@
         "category": "model",
         "icon": "langgenius/packages/aihubmix/_assets/icon.svg",
         "index_id": "langgenius___aihubmix",
-        "install_count": 83611,
+        "install_count": 85029,
         "label": {
             "en_US": "Aihubmix",
             "ja_JP": "Aihubmix",
             "pt_BR": "Aihubmix",
             "zh_Hans": "Aihubmix"
         },
-        "latest_package_identifier": "langgenius/aihubmix:0.0.66@9361e6e9148e440c037071ebb6d44eb410eb24bda446ab72be99d1e5ed1b399b",
-        "latest_version": "0.0.66",
+        "latest_package_identifier": "langgenius/aihubmix:0.0.67@13ca312f4885fe383720f85d848039057ba6bc0476aa8ea0499639392fde90e3",
+        "latest_version": "0.0.67",
         "name": "aihubmix",
         "org": "langgenius",
         "plugin_id": "langgenius/aihubmix",
@@ -1037,7 +1037,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-12-10T13:56:14Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [],
@@ -1047,12 +1047,12 @@
         "category": "model",
         "icon": "langgenius/packages/huggingface_hub/_assets/icon.svg",
         "index_id": "langgenius___huggingface_hub",
-        "install_count": 79950,
+        "install_count": 82792,
         "label": {
             "en_US": "Hugging Face Hub"
         },
-        "latest_package_identifier": "langgenius/huggingface_hub:0.0.13@e818afaf34c1dfc13cf19868344230457ba2c8c4838480bc056468923f382f9b",
-        "latest_version": "0.0.13",
+        "latest_package_identifier": "langgenius/huggingface_hub:0.0.14@969c6bc2a4a80fd3e0d387a6c2a2fb27eac37b31551f54eb7d496c62fd7dae80",
+        "latest_version": "0.0.14",
         "name": "huggingface_hub",
         "org": "langgenius",
         "plugin_id": "langgenius/huggingface_hub",
@@ -1075,7 +1075,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:07Z"
+        "version_updated_at": "2026-12-16T15:41:20Z"
     },
     {
         "badges": [],
@@ -1087,7 +1087,7 @@
         "category": "model",
         "icon": "stvlynn/packages/lmstudio/_assets/icon.webp",
         "index_id": "stvlynn___lmstudio",
-        "install_count": 75623,
+        "install_count": 75651,
         "label": {
             "en_US": "LM Studio",
             "zh_Hans": "LM Studio"
@@ -1125,13 +1125,13 @@
         "category": "model",
         "icon": "langgenius/packages/groq/_assets/icon_s_en.svg",
         "index_id": "langgenius___groq",
-        "install_count": 60276,
+        "install_count": 64854,
         "label": {
             "en_US": "GroqCloud",
             "zh_Hans": "GroqCloud"
         },
-        "latest_package_identifier": "langgenius/groq:0.0.20@ecc58cf59b06533eaf63a9ddb8231de99994a70246b650e1b8917ffd0098bd55",
-        "latest_version": "0.0.20",
+        "latest_package_identifier": "langgenius/groq:0.0.21@30e32feb9ce194550c70b6fca3a9804e98de8214e45491e3f9a73a54e37752da",
+        "latest_version": "0.0.21",
         "name": "groq",
         "org": "langgenius",
         "plugin_id": "langgenius/groq",
@@ -1154,7 +1154,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:50:59Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -1165,7 +1165,7 @@
         "category": "model",
         "icon": "langgenius/packages/volcengine/_assets/icon.svg",
         "index_id": "langgenius___volcengine",
-        "install_count": 54177,
+        "install_count": 54268,
         "label": {
             "en_US": "Volcengine",
             "zh_Hans": "火山方舟"
@@ -1204,12 +1204,12 @@
         "category": "model",
         "icon": "langgenius/packages/azure_ai_studio/_assets/icon.svg",
         "index_id": "langgenius___azure_ai_studio",
-        "install_count": 52088,
+        "install_count": 53015,
         "label": {
             "en_US": "Azure AI Studio"
         },
-        "latest_package_identifier": "langgenius/azure_ai_studio:0.0.23@5278466c656fd569b019d9f6fd4b1c50b7d331ead3e36559fcdb9991d6c6a8a9",
-        "latest_version": "0.0.23",
+        "latest_package_identifier": "langgenius/azure_ai_studio:0.0.24@007e17d8206c11ee590a3b9ec7902545ac1a3cdc76d5cad4f88c1abc8f9831db",
+        "latest_version": "0.0.24",
         "name": "azure_ai_studio",
         "org": "langgenius",
         "plugin_id": "langgenius/azure_ai_studio",
@@ -1232,7 +1232,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-18T09:55:34Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [],
@@ -1243,12 +1243,12 @@
         "category": "model",
         "icon": "langgenius/packages/gpustack/_assets/icon.svg",
         "index_id": "langgenius___gpustack",
-        "install_count": 47931,
+        "install_count": 48310,
         "label": {
             "en_US": "GPUStack"
         },
-        "latest_package_identifier": "langgenius/gpustack:0.0.23@333196a3376f0fa0477889b12aa829c695041263d94773231406252d540e07c7",
-        "latest_version": "0.0.23",
+        "latest_package_identifier": "langgenius/gpustack:0.0.24@283f69a42194085575f26d5984ad747f3af82231e14198a39a954cda99542fcf",
+        "latest_version": "0.0.24",
         "name": "gpustack",
         "org": "langgenius",
         "plugin_id": "langgenius/gpustack",
@@ -1271,7 +1271,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-22T10:41:52Z"
+        "version_updated_at": "2026-12-16T15:41:13Z"
     },
     {
         "badges": [],
@@ -1281,12 +1281,12 @@
         "category": "model",
         "icon": "langgenius/packages/localai/_assets/icon.svg",
         "index_id": "langgenius___localai",
-        "install_count": 38647,
+        "install_count": 39000,
         "label": {
             "en_US": "LocalAI"
         },
-        "latest_package_identifier": "langgenius/localai:0.0.10@6af647fe14014f8609eff60e618fa3ec1360fe7a0108d835c8fcc6e76c680866",
-        "latest_version": "0.0.10",
+        "latest_package_identifier": "langgenius/localai:0.0.11@7872ef0fe95f7a468d2ef06a730813bc89099b1d70ccba428c0506fc27f252da",
+        "latest_version": "0.0.11",
         "name": "localai",
         "org": "langgenius",
         "plugin_id": "langgenius/localai",
@@ -1309,7 +1309,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:00Z"
+        "version_updated_at": "2026-12-16T15:41:17Z"
     },
     {
         "badges": [],
@@ -1319,12 +1319,12 @@
         "category": "model",
         "icon": "langgenius/packages/chatglm/_assets/icon.svg",
         "index_id": "langgenius___chatglm",
-        "install_count": 28160,
+        "install_count": 29108,
         "label": {
             "en_US": "ChatGLM"
         },
-        "latest_package_identifier": "langgenius/chatglm:0.0.9@c7ca7617cfa8e02285cdcfb584ea2acbb1dc082e9f010b40bc7c747677dd27a7",
-        "latest_version": "0.0.9",
+        "latest_package_identifier": "langgenius/chatglm:0.0.10@c290a14dbb8c1b87c57c710dc024ed773b975c765950300ccf1c0439cab857c9",
+        "latest_version": "0.0.10",
         "name": "chatglm",
         "org": "langgenius",
         "plugin_id": "langgenius/chatglm",
@@ -1347,7 +1347,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:50:59Z"
+        "version_updated_at": "2026-12-16T15:41:18Z"
     },
     {
         "badges": [],
@@ -1358,12 +1358,12 @@
         "category": "model",
         "icon": "langgenius/packages/fishaudio/_assets/icon.svg",
         "index_id": "langgenius___fishaudio",
-        "install_count": 28132,
+        "install_count": 28348,
         "label": {
             "en_US": "Fish Audio"
         },
-        "latest_package_identifier": "langgenius/fishaudio:0.1.0@9971b60eb907b092a19f1b05b75d878dfa55c3bc53d8e43786a583c1b44c8a7a",
-        "latest_version": "0.1.0",
+        "latest_package_identifier": "langgenius/fishaudio:0.1.1@3019ee844e8666e94ae6bfcd6d6af59b4a5282c5c3b6b7a7590ff7f7bf8feffd",
+        "latest_version": "0.1.1",
         "name": "fishaudio",
         "org": "langgenius",
         "plugin_id": "langgenius/fishaudio",
@@ -1386,7 +1386,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-12-13T08:45:50Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -1397,13 +1397,13 @@
         "category": "model",
         "icon": "langgenius/packages/maas/_assets/icon.svg",
         "index_id": "langgenius___maas",
-        "install_count": 25250,
+        "install_count": 25582,
         "label": {
             "en_US": "Huawei Cloud MaaS",
             "zh_Hans": "华为云MaaS平台"
         },
-        "latest_package_identifier": "langgenius/maas:0.0.31@923cdb6526fef87a2b4a96468723f5215a9fb8e6f00b7d08819472dbfa0403bf",
-        "latest_version": "0.0.31",
+        "latest_package_identifier": "langgenius/maas:0.0.32@1c7b5c03aeaa119652e4e6a989d5aa7d19435fc16ccb44f51e7e772ec0447548",
+        "latest_version": "0.0.32",
         "name": "maas",
         "org": "langgenius",
         "plugin_id": "langgenius/maas",
@@ -1426,7 +1426,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-12-09T02:18:38Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -1437,12 +1437,12 @@
         "category": "model",
         "icon": "langgenius/packages/mistralai/_assets/icon.svg",
         "index_id": "langgenius___mistralai",
-        "install_count": 23246,
+        "install_count": 24272,
         "label": {
             "en_US": "MistralAI"
         },
-        "latest_package_identifier": "langgenius/mistralai:0.0.18@14c86e30af36cd66d0d2b63e4c6094aa6ebbc66809da6a764d76c293bc91d6a6",
-        "latest_version": "0.0.18",
+        "latest_package_identifier": "langgenius/mistralai:0.0.19@6d47e4b1afd9ce7192fe30c09f78cc632edafd368cb4b47a33180e5d3f71d762",
+        "latest_version": "0.0.19",
         "name": "mistralai",
         "org": "langgenius",
         "plugin_id": "langgenius/mistralai",
@@ -1465,7 +1465,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-18T00:51:18Z"
+        "version_updated_at": "2026-12-16T15:41:13Z"
     },
     {
         "badges": [],
@@ -1476,13 +1476,13 @@
         "category": "model",
         "icon": "langgenius/packages/mimo/_assets/icon_s_en.png",
         "index_id": "langgenius___mimo",
-        "install_count": 22623,
+        "install_count": 23667,
         "label": {
             "en_US": "Xiaomi MiMo",
             "zh_Hans": "Xiaomi MiMo"
         },
-        "latest_package_identifier": "langgenius/mimo:0.0.13@b8b655b5bf37e34649e808bda1c45e6e9b9b70c3525d417af26d8fff6fd7759b",
-        "latest_version": "0.0.13",
+        "latest_package_identifier": "langgenius/mimo:0.0.14@f7109b65ba63562e5b3fb1fdb6bfee0bac7096c90a3805c73c4eeb3d31d3eb07",
+        "latest_version": "0.0.14",
         "name": "mimo",
         "org": "langgenius",
         "plugin_id": "langgenius/mimo",
@@ -1505,7 +1505,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:04Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [],
@@ -1515,7 +1515,7 @@
         "category": "model",
         "icon": "langgenius/packages/openllm/_assets/icon.svg",
         "index_id": "langgenius___openllm",
-        "install_count": 19470,
+        "install_count": 19476,
         "label": {
             "en_US": "OpenLLM"
         },
@@ -1554,7 +1554,7 @@
         "category": "model",
         "icon": "langgenius/packages/nvidia_nim/_assets/icon.svg",
         "index_id": "langgenius___nvidia_nim",
-        "install_count": 17530,
+        "install_count": 17555,
         "label": {
             "en_US": "NVIDIA NIM"
         },
@@ -1592,7 +1592,7 @@
         "category": "model",
         "icon": "langgenius/packages/tencent/_assets/icon.svg",
         "index_id": "langgenius___tencent",
-        "install_count": 12809,
+        "install_count": 12829,
         "label": {
             "en_US": "tencent"
         },
@@ -1631,13 +1631,13 @@
         "category": "model",
         "icon": "langgenius/packages/gitee_ai/_assets/icon.svg",
         "index_id": "langgenius___gitee_ai",
-        "install_count": 11171,
+        "install_count": 11319,
         "label": {
             "en_US": "Gitee AI",
             "zh_Hans": "模力方舟"
         },
-        "latest_package_identifier": "langgenius/gitee_ai:0.1.13@a550c28f3165ddfbff4b86b73985acf6d694ba514e68c5d94bd7e6e342b3e3a4",
-        "latest_version": "0.1.13",
+        "latest_package_identifier": "langgenius/gitee_ai:0.1.14@3c9481ca0ef8babb9ddf84b0b0609e7d5828f95b8e0888a9b2d5d68ba8a489fd",
+        "latest_version": "0.1.14",
         "name": "gitee_ai",
         "org": "langgenius",
         "plugin_id": "langgenius/gitee_ai",
@@ -1660,7 +1660,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-18T09:55:34Z"
+        "version_updated_at": "2026-12-16T15:41:16Z"
     },
     {
         "badges": [],
@@ -1671,7 +1671,7 @@
         "category": "model",
         "icon": "langgenius/packages/nvidia/_assets/icon.svg",
         "index_id": "langgenius___nvidia",
-        "install_count": 10205,
+        "install_count": 10221,
         "label": {
             "en_US": "API Catalog"
         },
@@ -1712,7 +1712,7 @@
         "category": "model",
         "icon": "infiniai/packages/infiniai/_assets/icon.svg",
         "index_id": "infiniai___infiniai",
-        "install_count": 8585,
+        "install_count": 8599,
         "label": {
             "en_US": "无问芯穹",
             "ja_JP": "无问芯穹",
@@ -1753,13 +1753,13 @@
         "category": "model",
         "icon": "langgenius/packages/baichuan/_assets/icon.svg",
         "index_id": "langgenius___baichuan",
-        "install_count": 7909,
+        "install_count": 8027,
         "label": {
             "en_US": "Baichuan",
             "zh_Hans": "百川智能"
         },
-        "latest_package_identifier": "langgenius/baichuan:0.0.14@be7ff3f46a5238e3906ac67cbc2c65043c607cede158db7bd5b1937e40281f6e",
-        "latest_version": "0.0.14",
+        "latest_package_identifier": "langgenius/baichuan:0.0.15@8c8e0d32085291037b250f671ae258a1fcbf385fd73900bc1328cafc3217caa7",
+        "latest_version": "0.0.15",
         "name": "baichuan",
         "org": "langgenius",
         "plugin_id": "langgenius/baichuan",
@@ -1782,7 +1782,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-27T02:07:17Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [
@@ -1795,7 +1795,7 @@
         "category": "model",
         "icon": "cnjasonz/packages/ppio/_assets/icon_s_en.svg",
         "index_id": "cnjasonz___ppio",
-        "install_count": 7883,
+        "install_count": 7897,
         "label": {
             "en_US": "PPIO",
             "zh_Hans": "PPIO 派欧云"
@@ -1839,7 +1839,7 @@
         "category": "model",
         "icon": "langgenius/packages/stepfun/_assets/icon.svg",
         "index_id": "langgenius___stepfun",
-        "install_count": 7711,
+        "install_count": 7712,
         "label": {
             "en_US": "Stepfun",
             "zh_Hans": "阶跃星辰"
@@ -1873,44 +1873,6 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Models provide by Tencent LKEAP, such as deepseek-v3-0324, deepseek-r1-0528.",
-            "zh_Hans": "腾讯知识引擎大模型相关原子能力，如deepseek-v3-0324, deepseek-r1-0528."
-        },
-        "category": "model",
-        "icon": "higgs-projects/packages/lkeap/_assets/icon_s_en.svg",
-        "index_id": "higgs-projects___lkeap",
-        "install_count": 6896,
-        "label": {
-            "en_US": "LKEAP",
-            "zh_Hans": "腾讯知识引擎"
-        },
-        "latest_package_identifier": "higgs-projects/lkeap:0.0.3@ad77279355055c5299881d898714cfe2b4abf2a8e089ceaa33a8fced2f7b1c2e",
-        "latest_version": "0.0.3",
-        "name": "lkeap",
-        "org": "higgs-projects",
-        "plugin_id": "higgs-projects/lkeap",
-        "plugins": {
-            "agent_strategies": null,
-            "endpoints": null,
-            "models": [
-                "provider/lkeap.yaml"
-            ],
-            "tools": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2025-06-06T01:29:40Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "Higress AI Gateway model proxy. Access a wide range of model providers or self-hosted inference services via the Higress AI Gateway Model API.",
             "ja_JP": "Higress AI ゲートウェイのモデルプロキシ。Higress AI ゲートウェイの Model API にアクセスして、豊富なモデルプロバイダーや自社ホストの推論サービスを利用できます。",
             "pt_BR": "Proxy de modelos do Higress AI Gateway. Acesse diversos provedores de modelos ou serviços de inferência auto-hospedados via a Model API do Higress AI Gateway.",
@@ -1919,7 +1881,7 @@
         "category": "model",
         "icon": "higress/packages/higress/_assets/icon.png",
         "index_id": "higress___higress",
-        "install_count": 6894,
+        "install_count": 6908,
         "label": {
             "en_US": "higress",
             "ja_JP": "higress",
@@ -1955,12 +1917,50 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Models provide by Tencent LKEAP, such as deepseek-v3-0324, deepseek-r1-0528.",
+            "zh_Hans": "腾讯知识引擎大模型相关原子能力，如deepseek-v3-0324, deepseek-r1-0528."
+        },
+        "category": "model",
+        "icon": "higgs-projects/packages/lkeap/_assets/icon_s_en.svg",
+        "index_id": "higgs-projects___lkeap",
+        "install_count": 6897,
+        "label": {
+            "en_US": "LKEAP",
+            "zh_Hans": "腾讯知识引擎"
+        },
+        "latest_package_identifier": "higgs-projects/lkeap:0.0.3@ad77279355055c5299881d898714cfe2b4abf2a8e089ceaa33a8fced2f7b1c2e",
+        "latest_version": "0.0.3",
+        "name": "lkeap",
+        "org": "higgs-projects",
+        "plugin_id": "higgs-projects/lkeap",
+        "plugins": {
+            "agent_strategies": null,
+            "endpoints": null,
+            "models": [
+                "provider/lkeap.yaml"
+            ],
+            "tools": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2025-06-06T01:29:40Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Voyage"
         },
         "category": "model",
         "icon": "langgenius/packages/voyage/_assets/icon.svg",
         "index_id": "langgenius___voyage",
-        "install_count": 6879,
+        "install_count": 6889,
         "label": {
             "en_US": "Voyage"
         },
@@ -1999,7 +1999,7 @@
         "category": "model",
         "icon": "qiniu/packages/qiniu/_assets/icon_s_en.svg",
         "index_id": "qiniu___qiniu",
-        "install_count": 6584,
+        "install_count": 6597,
         "label": {
             "en_US": "Qiniu AI",
             "zh_Hans": "七牛云 AI"
@@ -2038,7 +2038,7 @@
         "category": "model",
         "icon": "langgenius/packages/replicate/_assets/icon.svg",
         "index_id": "langgenius___replicate",
-        "install_count": 6183,
+        "install_count": 6185,
         "label": {
             "en_US": "Replicate"
         },
@@ -2077,7 +2077,7 @@
         "category": "model",
         "icon": "langgenius/packages/yi/_assets/icon.svg",
         "index_id": "langgenius___yi",
-        "install_count": 6082,
+        "install_count": 6088,
         "label": {
             "en_US": "01.AI",
             "zh_Hans": "零一万物"
@@ -2117,13 +2117,13 @@
         "category": "model",
         "icon": "langgenius/packages/longcat/_assets/icon_s_en.svg",
         "index_id": "langgenius___longcat",
-        "install_count": 5464,
+        "install_count": 5639,
         "label": {
             "en_US": "LongCat",
             "zh_Hans": "LongCat"
         },
-        "latest_package_identifier": "langgenius/longcat:1.0.2@96a54eaf34b3ee4ad42a0d084676737522a5bf3004ba4a6e152e52c9158288e3",
-        "latest_version": "1.0.2",
+        "latest_package_identifier": "langgenius/longcat:1.0.3@a14ee3b270a7437529ecaf32267d4425aa29b946d5e285cfbe502be71d772091",
+        "latest_version": "1.0.3",
         "name": "longcat",
         "org": "langgenius",
         "plugin_id": "langgenius/longcat",
@@ -2146,7 +2146,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:00Z"
+        "version_updated_at": "2026-12-16T15:41:16Z"
     },
     {
         "badges": [],
@@ -2157,7 +2157,7 @@
         "category": "model",
         "icon": "captain1379/packages/jiekou/_assets/icon_s_en.svg",
         "index_id": "captain1379___jiekou",
-        "install_count": 5128,
+        "install_count": 5177,
         "label": {
             "en_US": "Jiekou.AI",
             "zh_Hans": "接口 AI"
@@ -2197,7 +2197,7 @@
         "category": "model",
         "icon": "lws123321/packages/tencent-tokenhub/_assets/icon_s_en.svg",
         "index_id": "lws123321___tencent-tokenhub",
-        "install_count": 4694,
+        "install_count": 4710,
         "label": {
             "en_US": "Tencent TokenHub",
             "zh_Hans": "腾讯TokenHub"
@@ -2241,7 +2241,7 @@
         "category": "model",
         "icon": "langgenius/packages/zhinao/_assets/icon.svg",
         "index_id": "langgenius___zhinao",
-        "install_count": 4620,
+        "install_count": 4627,
         "label": {
             "en_US": "360 AI",
             "zh_Hans": "360 智脑"
@@ -2281,7 +2281,7 @@
         "category": "model",
         "icon": "qianfan/packages/baidu_qianfan/_assets/icon_smart_cloud.png",
         "index_id": "qianfan___baidu_qianfan",
-        "install_count": 4609,
+        "install_count": 4611,
         "label": {
             "en_US": "baidu_qianfan",
             "zh_Hans": "baidu_qianfan"
@@ -2319,7 +2319,7 @@
         "category": "model",
         "icon": "wanghualoong/packages/new_api/_assets/icon.png",
         "index_id": "wanghualoong___new_api",
-        "install_count": 4328,
+        "install_count": 4332,
         "label": {
             "en_US": "New API"
         },
@@ -2352,12 +2352,56 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "AI large model API one-stop aggregation platform.",
+            "ja_JP": "AIの大規模モデルAPI一括集約プラットフォーム",
+            "pt_BR": "Plataforma de agregação única para APIs de modelos de IA.",
+            "zh_Hans": "AI大模型API一站式聚合平台"
+        },
+        "category": "model",
+        "icon": "langgenius/packages/deerapi/_assets/deerapi.svg",
+        "index_id": "langgenius___deerapi",
+        "install_count": 3912,
+        "label": {
+            "en_US": "DeerAPI",
+            "ja_JP": "DeerAPI",
+            "pt_BR": "DeerAPI",
+            "zh_Hans": "DeerAPI"
+        },
+        "latest_package_identifier": "langgenius/deerapi:1.0.12@8058b53cecd72d3e88068a8df969ef0ce0275471ebf9031667e9a876b91b5711",
+        "latest_version": "1.0.12",
+        "name": "deerapi",
+        "org": "langgenius",
+        "plugin_id": "langgenius/deerapi",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/deerapi.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": null,
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "langgenius"
+        },
+        "version_updated_at": "2026-12-16T15:41:16Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "together.ai"
         },
         "category": "model",
         "icon": "langgenius/packages/togetherai/_assets/icon.svg",
         "index_id": "langgenius___togetherai",
-        "install_count": 3854,
+        "install_count": 3857,
         "label": {
             "en_US": "Together.AI"
         },
@@ -2390,94 +2434,6 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "AI large model API one-stop aggregation platform.",
-            "ja_JP": "AIの大規模モデルAPI一括集約プラットフォーム",
-            "pt_BR": "Plataforma de agregação única para APIs de modelos de IA.",
-            "zh_Hans": "AI大模型API一站式聚合平台"
-        },
-        "category": "model",
-        "icon": "langgenius/packages/deerapi/_assets/deerapi.svg",
-        "index_id": "langgenius___deerapi",
-        "install_count": 3817,
-        "label": {
-            "en_US": "DeerAPI",
-            "ja_JP": "DeerAPI",
-            "pt_BR": "DeerAPI",
-            "zh_Hans": "DeerAPI"
-        },
-        "latest_package_identifier": "langgenius/deerapi:1.0.11@e19dca743aa3bdec3f092dcc6e0b9785513d36bfc541f2ca1fae46f666dc3fb5",
-        "latest_version": "1.0.11",
-        "name": "deerapi",
-        "org": "langgenius",
-        "plugin_id": "langgenius/deerapi",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/deerapi.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": null,
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "langgenius"
-        },
-        "version_updated_at": "2026-10-24T04:51:11Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Self deployed model provider - Amazon SageMaker",
-            "ja_JP": "Self deployed model provider - Amazon SageMaker",
-            "pt_BR": "Self deployed model provider - Amazon SageMaker",
-            "zh_Hans": "Self deployed model provider - Amazon SageMaker"
-        },
-        "category": "model",
-        "icon": "langgenius/packages/sagemaker/_assets/icon.svg",
-        "index_id": "langgenius___sagemaker",
-        "install_count": 3764,
-        "label": {
-            "en_US": "Amazon SageMaker",
-            "ja_JP": "Amazon SageMaker",
-            "pt_BR": "Amazon SageMaker",
-            "zh_Hans": "Amazon SageMaker"
-        },
-        "latest_package_identifier": "langgenius/sagemaker:0.0.21@292acb0245cbb1fb807c1abdeed8de90f8f8c517d5a0948449ab321e3aa0e0b8",
-        "latest_version": "0.0.21",
-        "name": "sagemaker",
-        "org": "langgenius",
-        "plugin_id": "langgenius/sagemaker",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/sagemaker.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "langgenius"
-        },
-        "version_updated_at": "2026-10-24T05:07:30Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "UCloud provides quick access to mainstream model API, including DeepSeek, Qwen, Ernie, Flux, and other popular models for scenarios such as llm and text-to-image models.",
             "ja_JP": "UCloud をモデルプロバイダーとして統合する Dify プラグインで、Dify 内での AI モデルのシームレスなデプロイと利用を可能にします。",
             "pt_BR": "Um plugin do Dify que integra o UCloud como provedor de modelos, permitindo a implantação e uso contínuos de modelos de IA no Dify.",
@@ -2486,7 +2442,7 @@
         "category": "model",
         "icon": "ucloud/packages/ucloud/_assets/icon.png",
         "index_id": "ucloud___ucloud",
-        "install_count": 3761,
+        "install_count": 3770,
         "label": {
             "en_US": "UCloud",
             "ja_JP": "UCloud",
@@ -2526,6 +2482,50 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Self deployed model provider - Amazon SageMaker",
+            "ja_JP": "Self deployed model provider - Amazon SageMaker",
+            "pt_BR": "Self deployed model provider - Amazon SageMaker",
+            "zh_Hans": "Self deployed model provider - Amazon SageMaker"
+        },
+        "category": "model",
+        "icon": "langgenius/packages/sagemaker/_assets/icon.svg",
+        "index_id": "langgenius___sagemaker",
+        "install_count": 3766,
+        "label": {
+            "en_US": "Amazon SageMaker",
+            "ja_JP": "Amazon SageMaker",
+            "pt_BR": "Amazon SageMaker",
+            "zh_Hans": "Amazon SageMaker"
+        },
+        "latest_package_identifier": "langgenius/sagemaker:0.0.21@292acb0245cbb1fb807c1abdeed8de90f8f8c517d5a0948449ab321e3aa0e0b8",
+        "latest_version": "0.0.21",
+        "name": "sagemaker",
+        "org": "langgenius",
+        "plugin_id": "langgenius/sagemaker",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/sagemaker.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "langgenius"
+        },
+        "version_updated_at": "2026-10-24T05:07:30Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Models provided by OCI Generative AI, such as Grok 4.x, Gemini 2.5, gpt-oss, Llama 4, Cohere Command A, Embed 4 and Rerank 4.",
             "ja_JP": "OCI Generative AI が提供する Grok 4.x、Gemini 2.5、gpt-oss、Llama 4、Cohere Command A、Embed 4、Rerank 4 などのモデル。",
             "zh_Hans": "OCI 生成式 AI 提供的模型，例如 Grok 4.x、Gemini 2.5、gpt-oss、Llama 4、Cohere Command A、Embed 4 和 Rerank 4。"
@@ -2533,7 +2533,7 @@
         "category": "model",
         "icon": "langgenius/packages/oci/_assets/icon.svg",
         "index_id": "langgenius___oci",
-        "install_count": 3639,
+        "install_count": 3641,
         "label": {
             "en_US": "OCI Generative AI"
         },
@@ -2612,13 +2612,13 @@
         "category": "model",
         "icon": "langgenius/packages/fireworks/_assets/icon.svg",
         "index_id": "langgenius___fireworks",
-        "install_count": 3382,
+        "install_count": 3469,
         "label": {
             "en_US": "Fireworks AI",
             "zh_Hans": "Fireworks AI"
         },
-        "latest_package_identifier": "langgenius/fireworks:0.0.16@4d189b0775fb5c73f4efe5683ccf9a5dc352bc2619848dd792a9116f254a74ed",
-        "latest_version": "0.0.16",
+        "latest_package_identifier": "langgenius/fireworks:0.0.17@1937a7dfcc04b75dc60a8701d8a5cc40467d0c8a0e8c644a8f79a7ffb433b3b9",
+        "latest_version": "0.0.17",
         "name": "fireworks",
         "org": "langgenius",
         "plugin_id": "langgenius/fireworks",
@@ -2641,7 +2641,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-27T02:07:16Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [],
@@ -2652,7 +2652,7 @@
         "category": "model",
         "icon": "axdlee/packages/sophnet/_assets/icon.svg",
         "index_id": "axdlee___sophnet",
-        "install_count": 3306,
+        "install_count": 3315,
         "label": {
             "en_US": "SophNet",
             "zh_Hans": "SophNet 算能"
@@ -2695,12 +2695,12 @@
         "category": "model",
         "icon": "langgenius/packages/nomic/_assets/icon.svg",
         "index_id": "langgenius___nomic",
-        "install_count": 3098,
+        "install_count": 3125,
         "label": {
             "en_US": "nomic"
         },
-        "latest_package_identifier": "langgenius/nomic:0.0.11@3504b8c4dd503bd3649a7ae6431d4ee98c4af3c1ff74d0f22fcb95f3973eed2c",
-        "latest_version": "0.0.11",
+        "latest_package_identifier": "langgenius/nomic:0.0.12@5e1b0963f2cb47d657393970c1675263185c54f5e86af6b5ae0433f7b0abf1c2",
+        "latest_version": "0.0.12",
         "name": "nomic",
         "org": "langgenius",
         "plugin_id": "langgenius/nomic",
@@ -2723,7 +2723,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:00Z"
+        "version_updated_at": "2026-12-16T15:41:12Z"
     },
     {
         "badges": [],
@@ -2736,15 +2736,15 @@
         "category": "model",
         "icon": "langgenius/packages/cometapi/_assets/cometapi_small.png",
         "index_id": "langgenius___cometapi",
-        "install_count": 2940,
+        "install_count": 3020,
         "label": {
             "en_US": "CometAPI",
             "ja_JP": "CometAPI",
             "pt_BR": "CometAPI",
             "zh_Hans": "CometAPI"
         },
-        "latest_package_identifier": "langgenius/cometapi:1.0.12@a82a02ce27c051082835903411f1e096c1a5dc4ab582ff7d80fe86c37aeb074a",
-        "latest_version": "1.0.12",
+        "latest_package_identifier": "langgenius/cometapi:1.0.13@f0de01f32a551bc046a2391a9e25297ff6af8244ef38f2af46da0ed80bb692d3",
+        "latest_version": "1.0.13",
         "name": "cometapi",
         "org": "langgenius",
         "plugin_id": "langgenius/cometapi",
@@ -2767,7 +2767,46 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-27T02:07:18Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "Lemonade lets you run local models with NPU and GPU acceleration.",
+            "zh_Hans": "Lemonade 让你在 NPU 和 GPU 上运行本地模型。"
+        },
+        "category": "model",
+        "icon": "langgenius/packages/lemonade/_assets/icon.svg",
+        "index_id": "langgenius___lemonade",
+        "install_count": 2949,
+        "label": {
+            "en_US": "Lemonade"
+        },
+        "latest_package_identifier": "langgenius/lemonade:0.0.20@af24d4f8cccb886ca641086cdd216042fd9894814fa5b61f7219e3b5f6621972",
+        "latest_version": "0.0.20",
+        "name": "lemonade",
+        "org": "langgenius",
+        "plugin_id": "langgenius/lemonade",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/lemonade.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "",
+        "repository": null,
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "langgenius"
+        },
+        "version_updated_at": "2026-12-16T15:41:18Z"
     },
     {
         "badges": [],
@@ -2780,7 +2819,7 @@
         "category": "model",
         "icon": "cdpath/packages/dify-elevenlabs-provider/_assets/icon.svg",
         "index_id": "cdpath___dify-elevenlabs-provider",
-        "install_count": 2902,
+        "install_count": 2903,
         "label": {
             "en_US": "ElevenLabs",
             "ja_JP": "ElevenLabs",
@@ -2814,52 +2853,13 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Lemonade lets you run local models with NPU and GPU acceleration.",
-            "zh_Hans": "Lemonade 让你在 NPU 和 GPU 上运行本地模型。"
-        },
-        "category": "model",
-        "icon": "langgenius/packages/lemonade/_assets/icon.svg",
-        "index_id": "langgenius___lemonade",
-        "install_count": 2874,
-        "label": {
-            "en_US": "Lemonade"
-        },
-        "latest_package_identifier": "langgenius/lemonade:0.0.19@a3f00aa31b709f7ba8bd250f50088620f105ee7b909d6ddf9bda0ddc4960afc7",
-        "latest_version": "0.0.19",
-        "name": "lemonade",
-        "org": "langgenius",
-        "plugin_id": "langgenius/lemonade",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/lemonade.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "",
-        "repository": null,
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "langgenius"
-        },
-        "version_updated_at": "2026-10-24T04:51:04Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "using lightrag as the model provider",
             "zh_Hans": "使用lightrag作为模型供应商"
         },
         "category": "model",
         "icon": "dadastory/packages/lightrag/_assets/icon.svg",
         "index_id": "dadastory___lightrag",
-        "install_count": 2744,
+        "install_count": 2748,
         "label": {
             "en_US": "lightrag",
             "ja_JP": "lightrag",
@@ -2900,7 +2900,7 @@
         "category": "model",
         "icon": "langgenius/packages/triton_inference_server/_assets/icon.svg",
         "index_id": "langgenius___triton_inference_server",
-        "install_count": 2408,
+        "install_count": 2409,
         "label": {
             "en_US": "Triton Inference Server"
         },
@@ -2939,13 +2939,13 @@
         "category": "model",
         "icon": "langgenius/packages/funasr/_assets/icon_s_en.svg",
         "index_id": "langgenius___funasr",
-        "install_count": 2020,
+        "install_count": 2119,
         "label": {
             "en_US": "FunASR",
             "zh_Hans": "FunASR"
         },
-        "latest_package_identifier": "langgenius/funasr:0.1.4@23f63e1b46712753cd8912100b1ffaf7c9ec664d2d3aff4477b1fc1d20e3dbdb",
-        "latest_version": "0.1.4",
+        "latest_package_identifier": "langgenius/funasr:0.1.5@48b4dd0776a5267beb8809ac7e52176fe6f5263850fc21ad5c61361345811696",
+        "latest_version": "0.1.5",
         "name": "funasr",
         "org": "langgenius",
         "plugin_id": "langgenius/funasr",
@@ -2968,7 +2968,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:00Z"
+        "version_updated_at": "2026-12-16T15:41:14Z"
     },
     {
         "badges": [],
@@ -2979,13 +2979,13 @@
         "category": "model",
         "icon": "langgenius/packages/ant_ling/_assets/icon_s_zh.svg",
         "index_id": "langgenius___ant_ling",
-        "install_count": 1973,
+        "install_count": 2029,
         "label": {
             "en_US": "Ant Ling",
             "zh_Hans": "蚂蚁百灵"
         },
-        "latest_package_identifier": "langgenius/ant_ling:0.2.0@e5865e14c5f9807d921bd847da6e1c002430440e7eeaef66c6b8da3fbf84eace",
-        "latest_version": "0.2.0",
+        "latest_package_identifier": "langgenius/ant_ling:0.2.1@11796653436009b31c247e723362f3e1b3b98a4027fa04ea62e269c995e2562c",
+        "latest_version": "0.2.1",
         "name": "ant_ling",
         "org": "langgenius",
         "plugin_id": "langgenius/ant_ling",
@@ -3008,7 +3008,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-11-27T02:08:07Z"
+        "version_updated_at": "2026-12-16T15:41:18Z"
     },
     {
         "badges": [],
@@ -3019,13 +3019,13 @@
         "category": "model",
         "icon": "langgenius/packages/maas_hk/_assets/icon.svg",
         "index_id": "langgenius___maas_hk",
-        "install_count": 1855,
+        "install_count": 1939,
         "label": {
             "en_US": "Huawei Cloud MaaS - HK",
             "zh_Hans": "华为云MaaS平台 - HK"
         },
-        "latest_package_identifier": "langgenius/maas_hk:0.0.11@bf4b09702bf145b165d27564c9609a02bfcc71b711aff9449f8b76efed196b23",
-        "latest_version": "0.0.11",
+        "latest_package_identifier": "langgenius/maas_hk:0.0.12@0d5b1ee2e25816c0d03a5f2dc9e3b7988f4766780d082ea3e174543e87239e2b",
+        "latest_version": "0.0.12",
         "name": "maas_hk",
         "org": "langgenius",
         "plugin_id": "langgenius/maas_hk",
@@ -3048,7 +3048,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:51:02Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -3058,7 +3058,7 @@
         "category": "model",
         "icon": "langgenius/packages/upstage/_assets/icon.svg",
         "index_id": "langgenius___upstage",
-        "install_count": 1847,
+        "install_count": 1850,
         "label": {
             "en_US": "upstage"
         },
@@ -3097,7 +3097,7 @@
         "category": "model",
         "icon": "langgenius/packages/novita/_assets/icon.svg",
         "index_id": "langgenius___novita",
-        "install_count": 1706,
+        "install_count": 1707,
         "label": {
             "en_US": "Novita"
         },
@@ -3128,6 +3128,52 @@
         "version_updated_at": "2026-10-24T04:51:03Z"
     },
     {
+        "badges": [
+            "partner"
+        ],
+        "brief": {
+            "en_US": "GMI Cloud",
+            "ja_JP": "GMI Cloud",
+            "pt_BR": "GMI Cloud",
+            "zh_Hans": "GMI Cloud"
+        },
+        "category": "model",
+        "icon": "langgenius/packages/gmicloud/_assets/icon_gmi_small.svg",
+        "index_id": "langgenius___gmicloud",
+        "install_count": 1641,
+        "label": {
+            "en_US": "GMI Cloud",
+            "ja_JP": "GMI Cloud",
+            "pt_BR": "GMI Cloud",
+            "zh_Hans": "GMI Cloud"
+        },
+        "latest_package_identifier": "langgenius/gmicloud:0.0.14@d77ef3c599ec41997c20b3deca55d38b746ad5618a785159cb0efb8b2b23b4d5",
+        "latest_version": "0.0.14",
+        "name": "gmicloud",
+        "org": "langgenius",
+        "plugin_id": "langgenius/gmicloud",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/gmicloud.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "",
+        "repository": null,
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "langgenius"
+        },
+        "version_updated_at": "2026-12-16T15:41:15Z"
+    },
+    {
         "badges": [],
         "brief": {
             "en_US": "BurnCloud provides stable, cost-effective open-source model API services, supporting Claude 4.0/3.7/3.5, GPT 4o/4o-mini/o1/4.5 preview/o1-mini, GPT-image-1, Gemini 2.5 pro/2.0, DeepSeek R1/V3 and other industry-leading large models.",
@@ -3136,7 +3182,7 @@
         "category": "model",
         "icon": "zuiyue-com/packages/burncloud/_assets/icon_s_en.svg",
         "index_id": "zuiyue-com___burncloud",
-        "install_count": 1633,
+        "install_count": 1636,
         "label": {
             "en_US": "BurnCloud",
             "zh_Hans": "BurnCloud"
@@ -3212,50 +3258,42 @@
         "version_updated_at": "2026-10-24T05:07:27Z"
     },
     {
-        "badges": [
-            "partner"
-        ],
+        "badges": [],
         "brief": {
-            "en_US": "GMI Cloud",
-            "ja_JP": "GMI Cloud",
-            "pt_BR": "GMI Cloud",
-            "zh_Hans": "GMI Cloud"
+            "en_US": "Mixedbread"
         },
         "category": "model",
-        "icon": "langgenius/packages/gmicloud/_assets/icon_gmi_small.svg",
-        "index_id": "langgenius___gmicloud",
-        "install_count": 1589,
+        "icon": "langgenius/packages/mixedbread/_assets/icon.svg",
+        "index_id": "langgenius___mixedbread",
+        "install_count": 1582,
         "label": {
-            "en_US": "GMI Cloud",
-            "ja_JP": "GMI Cloud",
-            "pt_BR": "GMI Cloud",
-            "zh_Hans": "GMI Cloud"
+            "en_US": "Mixedbread"
         },
-        "latest_package_identifier": "langgenius/gmicloud:0.0.13@05f435dbed32d5bac9184160e9b5e6db12b1f994acd62c8a9f03f867303fe278",
-        "latest_version": "0.0.13",
-        "name": "gmicloud",
+        "latest_package_identifier": "langgenius/mixedbread:0.0.12@2fb53fb047031b8582e2397fe86f599d6855260ee5770874e765e9f7edf25a2e",
+        "latest_version": "0.0.12",
+        "name": "mixedbread",
         "org": "langgenius",
-        "plugin_id": "langgenius/gmicloud",
+        "plugin_id": "langgenius/mixedbread",
         "plugins": {
             "agent_strategies": null,
             "datasources": null,
             "endpoints": null,
             "models": [
-                "provider/gmicloud.yaml"
+                "provider/mixedbread.yaml"
             ],
             "tools": null,
             "triggers": null
         },
         "privacy_options": "",
         "privacy_policy": "",
-        "repository": null,
+        "repository": "",
         "status": "active",
         "tags": [],
         "type": "plugin",
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-12-09T02:22:49Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -3266,7 +3304,7 @@
         "category": "model",
         "icon": "langgenius/packages/opencode_go/_assets/icon.svg",
         "index_id": "langgenius___opencode_go",
-        "install_count": 1575,
+        "install_count": 1582,
         "label": {
             "en_US": "OpenCode Go",
             "zh_Hans": "OpenCode Go"
@@ -3300,51 +3338,13 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Mixedbread"
-        },
-        "category": "model",
-        "icon": "langgenius/packages/mixedbread/_assets/icon.svg",
-        "index_id": "langgenius___mixedbread",
-        "install_count": 1557,
-        "label": {
-            "en_US": "Mixedbread"
-        },
-        "latest_package_identifier": "langgenius/mixedbread:0.0.11@4bc739f7d6f4a1237711522b0a505a6cbff9f8a8f888959fffe9ccf588b28240",
-        "latest_version": "0.0.11",
-        "name": "mixedbread",
-        "org": "langgenius",
-        "plugin_id": "langgenius/mixedbread",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/mixedbread.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "",
-        "repository": "",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "langgenius"
-        },
-        "version_updated_at": "2026-10-24T04:51:01Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "AIPing provides access to various models (LLMs, text embedding, reranking, image generation), configurable via model name, API key, and other parameters.",
             "zh_Hans": "AIPing 提供对多种模型（大语言模型、文本嵌入、重排序、图片生成等）的访问，可通过模型名称、API 密钥及其他参数进行配置。"
         },
         "category": "model",
         "icon": "aiping/packages/aiping/_assets/icon.svg",
         "index_id": "aiping___aiping",
-        "install_count": 1519,
+        "install_count": 1521,
         "label": {
             "en_US": "AIPing",
             "zh_Hans": "AIPing"
@@ -3378,6 +3378,46 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Connect Dify to a LiteLLM Proxy. One OpenAI-compatible endpoint gives access to 100+ model providers.",
+            "zh_Hans": "连接 LiteLLM Proxy。通过一个 OpenAI 兼容端点即可调用 100 多个模型供应商。"
+        },
+        "category": "model",
+        "icon": "langgenius/packages/litellm/_assets/icon.svg",
+        "index_id": "langgenius___litellm",
+        "install_count": 1498,
+        "label": {
+            "en_US": "LiteLLM",
+            "zh_Hans": "LiteLLM"
+        },
+        "latest_package_identifier": "langgenius/litellm:0.0.4@dbd1b6c330fa92b09a07d2ebc2bc3fbfc2d619b6c77460103690872542123921",
+        "latest_version": "0.0.4",
+        "name": "litellm",
+        "org": "langgenius",
+        "plugin_id": "langgenius/litellm",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/litellm.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": null,
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "langgenius"
+        },
+        "version_updated_at": "2026-12-16T15:41:17Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Compshare provides quick access to mainstream model API, including DeepSeek, Qwen, Ernie, Flux, and other popular models for scenarios such as llm and text-to-image models.",
             "ja_JP": "Compshare をモデルプロバイダーとして統合する Dify プラグインで、Dify 内での AI モデルのシームレスなデプロイと利用を可能にします。",
             "pt_BR": "Um plugin do Dify que integra o Compshare como provedor de modelos, permitindo a implantação e uso contínuos de modelos de IA no Dify.",
@@ -3386,7 +3426,7 @@
         "category": "model",
         "icon": "compshare/packages/compshare/_assets/compshare.png",
         "index_id": "compshare___compshare",
-        "install_count": 1474,
+        "install_count": 1476,
         "label": {
             "en_US": "Compshare",
             "ja_JP": "Compshare",
@@ -3469,7 +3509,7 @@
         "category": "model",
         "icon": "zenmux/packages/zenmux-dify-plugin/_assets/icon.svg",
         "index_id": "zenmux___zenmux-dify-plugin",
-        "install_count": 1418,
+        "install_count": 1419,
         "label": {
             "en_US": "ZenMux"
         },
@@ -3540,46 +3580,6 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Connect Dify to a LiteLLM Proxy. One OpenAI-compatible endpoint gives access to 100+ model providers.",
-            "zh_Hans": "连接 LiteLLM Proxy。通过一个 OpenAI 兼容端点即可调用 100 多个模型供应商。"
-        },
-        "category": "model",
-        "icon": "langgenius/packages/litellm/_assets/icon.svg",
-        "index_id": "langgenius___litellm",
-        "install_count": 1299,
-        "label": {
-            "en_US": "LiteLLM",
-            "zh_Hans": "LiteLLM"
-        },
-        "latest_package_identifier": "langgenius/litellm:0.0.3@bd8ced8249689a85cc34cc0b6e1e0209476367e2b11c79875002887113001412",
-        "latest_version": "0.0.3",
-        "name": "litellm",
-        "org": "langgenius",
-        "plugin_id": "langgenius/litellm",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/litellm.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": null,
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "langgenius"
-        },
-        "version_updated_at": "2026-11-20T07:59:12Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "Alibaba Cloud AI Gateway plugin",
             "ja_JP": "Alibaba Cloud AI网关プラグイン",
             "pt_BR": "Alibaba Cloud AI Gateway plugin",
@@ -3588,7 +3588,7 @@
         "category": "model",
         "icon": "aliyun/packages/ai-gateway/_assets/icon.png",
         "index_id": "aliyun___ai-gateway",
-        "install_count": 1296,
+        "install_count": 1297,
         "label": {
             "en_US": "ai-gateway",
             "ja_JP": "ai-gateway",
@@ -3632,7 +3632,7 @@
         "category": "model",
         "icon": "uezo/packages/voicevox/_assets/icon.svg",
         "index_id": "uezo___voicevox",
-        "install_count": 1276,
+        "install_count": 1277,
         "label": {
             "en_US": "voicevox",
             "ja_JP": "voicevox",
@@ -3662,6 +3662,50 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2025-06-25T07:34:00Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "TypeSafe AI Jev for Dify question classifiers only",
+            "ja_JP": "TypeSafe AI Jev for Dify question classifiers only",
+            "pt_BR": "TypeSafe AI Jev for Dify question classifiers only",
+            "zh_Hans": "TypeSafe AI Jev for Dify question classifiers only"
+        },
+        "category": "model",
+        "icon": "langgenius/packages/typesafe_ai/_assets/icon.svg",
+        "index_id": "langgenius___typesafe_ai",
+        "install_count": 1143,
+        "label": {
+            "en_US": "TypeSafe AI",
+            "ja_JP": "TypeSafe AI",
+            "pt_BR": "TypeSafe AI",
+            "zh_Hans": "TypeSafe AI"
+        },
+        "latest_package_identifier": "langgenius/typesafe_ai:0.0.2@99c01494db3d156fda926e6f40b92a56ebc52d42b305a97aaa6d4598a32570ea",
+        "latest_version": "0.0.2",
+        "name": "typesafe_ai",
+        "org": "langgenius",
+        "plugin_id": "langgenius/typesafe_ai",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/typesafe_ai.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": null,
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "langgenius"
+        },
+        "version_updated_at": "2026-10-24T05:07:26Z"
     },
     {
         "badges": [],
@@ -3738,50 +3782,6 @@
             "authorized_category": "langgenius"
         },
         "version_updated_at": "2026-10-24T04:51:00Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "TypeSafe AI Jev for Dify question classifiers only",
-            "ja_JP": "TypeSafe AI Jev for Dify question classifiers only",
-            "pt_BR": "TypeSafe AI Jev for Dify question classifiers only",
-            "zh_Hans": "TypeSafe AI Jev for Dify question classifiers only"
-        },
-        "category": "model",
-        "icon": "langgenius/packages/typesafe_ai/_assets/icon.svg",
-        "index_id": "langgenius___typesafe_ai",
-        "install_count": 1139,
-        "label": {
-            "en_US": "TypeSafe AI",
-            "ja_JP": "TypeSafe AI",
-            "pt_BR": "TypeSafe AI",
-            "zh_Hans": "TypeSafe AI"
-        },
-        "latest_package_identifier": "langgenius/typesafe_ai:0.0.2@99c01494db3d156fda926e6f40b92a56ebc52d42b305a97aaa6d4598a32570ea",
-        "latest_version": "0.0.2",
-        "name": "typesafe_ai",
-        "org": "langgenius",
-        "plugin_id": "langgenius/typesafe_ai",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/typesafe_ai.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": null,
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "langgenius"
-        },
-        "version_updated_at": "2026-10-24T05:07:26Z"
     },
     {
         "badges": [],
@@ -3919,7 +3919,7 @@
         "category": "model",
         "icon": "shinemo/packages/tokenpony/_assets/icon.svg",
         "index_id": "shinemo___tokenpony",
-        "install_count": 1000,
+        "install_count": 1001,
         "label": {
             "en_US": "TokenPony",
             "ja_JP": "TokenPony",
@@ -3963,7 +3963,7 @@
         "category": "model",
         "icon": "arthur/packages/canopywave/_assets/icon.svg",
         "index_id": "arthur___canopywave",
-        "install_count": 982,
+        "install_count": 983,
         "label": {
             "en_US": "Canopy Wave",
             "ja_JP": "Canopy Wave",
@@ -4083,6 +4083,50 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "A llm plugin for huawei pangu model",
+            "ja_JP": "A llm plugin for huawei pangu model",
+            "pt_BR": "A llm plugin for huawei pangu model",
+            "zh_Hans": "华为盘古大模型插件"
+        },
+        "category": "model",
+        "icon": "dadastory/packages/pangu/_assets/PanguLargeModels.svg",
+        "index_id": "dadastory___pangu",
+        "install_count": 860,
+        "label": {
+            "en_US": "Pangu",
+            "ja_JP": "Pangu",
+            "pt_BR": "Pangu",
+            "zh_Hans": "盘古"
+        },
+        "latest_package_identifier": "dadastory/pangu:0.0.1@ceba23e692f64a42828ee71a3d951b1efd9f962c5d6bc47d31b602d1be9d385a",
+        "latest_version": "0.0.1",
+        "name": "pangu",
+        "org": "dadastory",
+        "plugin_id": "dadastory/pangu",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/pangu.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": null,
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2025-12-15T05:47:44Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Regolo.ai"
         },
         "category": "model",
@@ -4121,50 +4165,6 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "A llm plugin for huawei pangu model",
-            "ja_JP": "A llm plugin for huawei pangu model",
-            "pt_BR": "A llm plugin for huawei pangu model",
-            "zh_Hans": "华为盘古大模型插件"
-        },
-        "category": "model",
-        "icon": "dadastory/packages/pangu/_assets/PanguLargeModels.svg",
-        "index_id": "dadastory___pangu",
-        "install_count": 858,
-        "label": {
-            "en_US": "Pangu",
-            "ja_JP": "Pangu",
-            "pt_BR": "Pangu",
-            "zh_Hans": "盘古"
-        },
-        "latest_package_identifier": "dadastory/pangu:0.0.1@ceba23e692f64a42828ee71a3d951b1efd9f962c5d6bc47d31b602d1be9d385a",
-        "latest_version": "0.0.1",
-        "name": "pangu",
-        "org": "dadastory",
-        "plugin_id": "dadastory/pangu",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/pangu.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": null,
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2025-12-15T05:47:44Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "Featherless AI is a serverless inference provider that provides access to over 4200+ open source models, including LLama, Mistral, DeepSeek, Qwen, and more.",
             "ja_JP": "Featherless AI はサーバーレス推論プロバイダーで、LLama、Mistral、DeepSeek、Qwenなど、4200以上のオープンソースモデルへのアクセスを提供します。",
             "pt_BR": "Featherless AI é um provedor de inferência sem servidor que oferece acesso a mais de 4200 modelos de código aberto, incluindo LLama, Mistral, DeepSeek, Qwen e mais.",
@@ -4173,7 +4173,7 @@
         "category": "model",
         "icon": "featherlessai/packages/featherlessai/_assets/featherless.svg",
         "index_id": "featherlessai___featherlessai",
-        "install_count": 850,
+        "install_count": 852,
         "label": {
             "en_US": "FeatherlessAI",
             "ja_JP": "FeatherlessAI",
@@ -4256,7 +4256,7 @@
         "category": "model",
         "icon": "tplog/packages/sakura-ai-engine/_assets/sakura-ai-engine.svg",
         "index_id": "tplog___sakura-ai-engine",
-        "install_count": 815,
+        "install_count": 816,
         "label": {
             "en_US": "sakura-ai-engine",
             "ja_JP": "sakura-ai-engine",
@@ -4337,7 +4337,7 @@
         "category": "model",
         "icon": "atlascloudai/packages/atlascloud/_assets/icon.svg",
         "index_id": "atlascloudai___atlascloud",
-        "install_count": 791,
+        "install_count": 792,
         "label": {
             "en_US": "Atlas Cloud"
         },
@@ -4407,6 +4407,52 @@
         "version_updated_at": "2026-03-16T02:50:18Z"
     },
     {
+        "badges": [
+            "partner"
+        ],
+        "brief": {
+            "en_US": "Open models free APIs for Dify",
+            "zh_Hans": "面向 Dify 的免费开源模型 API"
+        },
+        "category": "model",
+        "icon": "amdtokenfactory/packages/amdtokenfactory/_assets/icon.png",
+        "index_id": "amdtokenfactory___amdtokenfactory",
+        "install_count": 769,
+        "label": {
+            "en_US": "AMD Free Token Factory",
+            "zh_Hans": "AMD Free Token Factory"
+        },
+        "latest_package_identifier": "amdtokenfactory/amdtokenfactory:0.0.31@acb9ab497a52b848f793e3ab2d07417860ab4893b957ab8cd6dcb248803f0234",
+        "latest_version": "0.0.31",
+        "name": "amdtokenfactory",
+        "org": "amdtokenfactory",
+        "plugin_id": "amdtokenfactory/amdtokenfactory",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/amdtokenfactory.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/JoursBleu/dify",
+        "status": "active",
+        "tags": [
+            {
+                "name": "other"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "partner"
+        },
+        "version_updated_at": "2026-12-15T01:41:23Z"
+    },
+    {
         "badges": [],
         "brief": {
             "en_US": "InsigmaAI .",
@@ -4442,52 +4488,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2025-08-21T15:17:21Z"
-    },
-    {
-        "badges": [
-            "partner"
-        ],
-        "brief": {
-            "en_US": "Open models free APIs for Dify",
-            "zh_Hans": "面向 Dify 的免费开源模型 API"
-        },
-        "category": "model",
-        "icon": "amdtokenfactory/packages/amdtokenfactory/_assets/icon.png",
-        "index_id": "amdtokenfactory___amdtokenfactory",
-        "install_count": 758,
-        "label": {
-            "en_US": "AMD Free Token Factory",
-            "zh_Hans": "AMD Free Token Factory"
-        },
-        "latest_package_identifier": "amdtokenfactory/amdtokenfactory:0.0.31@acb9ab497a52b848f793e3ab2d07417860ab4893b957ab8cd6dcb248803f0234",
-        "latest_version": "0.0.31",
-        "name": "amdtokenfactory",
-        "org": "amdtokenfactory",
-        "plugin_id": "amdtokenfactory/amdtokenfactory",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/amdtokenfactory.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/JoursBleu/dify",
-        "status": "active",
-        "tags": [
-            {
-                "name": "other"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "partner"
-        },
-        "version_updated_at": "2026-12-15T01:41:23Z"
     },
     {
         "badges": [],
@@ -4582,7 +4582,7 @@
         "category": "model",
         "icon": "fdq-shrimp/packages/moyu_ai_provider/_assets/icon.png",
         "index_id": "fdq-shrimp___moyu_ai_provider",
-        "install_count": 724,
+        "install_count": 725,
         "label": {
             "en_US": "Moyu AI",
             "zh_Hans": "魔芋AI"
@@ -4748,7 +4748,7 @@
         "category": "model",
         "icon": "zeabur/packages/zeabur_ai_hub/_assets/icon.svg",
         "index_id": "zeabur___zeabur_ai_hub",
-        "install_count": 623,
+        "install_count": 624,
         "label": {
             "en_US": "Zeabur AI Hub",
             "zh_Hans": "Zeabur AI Hub"
@@ -4872,13 +4872,13 @@
         "category": "model",
         "icon": "langgenius/packages/byteplus/_assets/icon_s_en.svg",
         "index_id": "langgenius___byteplus",
-        "install_count": 533,
+        "install_count": 580,
         "label": {
             "en_US": "BytePlus Seedance & Seedream",
             "zh_Hans": "BytePlus Seedance & Seedream"
         },
-        "latest_package_identifier": "langgenius/byteplus:0.0.7@d59112ee825170d19615982a8f998421f475c48b874520a7ca7fe881ce7cb274",
-        "latest_version": "0.0.7",
+        "latest_package_identifier": "langgenius/byteplus:0.0.8@470806eb835c59196c1d4b30c25aff2285d102bb896fa31cfbcdd54ea7ab5a0d",
+        "latest_version": "0.0.8",
         "name": "byteplus",
         "org": "langgenius",
         "plugin_id": "langgenius/byteplus",
@@ -4901,7 +4901,7 @@
         "verification": {
             "authorized_category": "langgenius"
         },
-        "version_updated_at": "2026-10-24T04:50:57Z"
+        "version_updated_at": "2026-12-16T15:41:15Z"
     },
     {
         "badges": [],
@@ -4912,7 +4912,7 @@
         "category": "model",
         "icon": "stvlynn/packages/lkeap-intl/_assets/icon_s_en.svg",
         "index_id": "stvlynn___lkeap-intl",
-        "install_count": 530,
+        "install_count": 531,
         "label": {
             "en_US": "LKEAP",
             "zh_Hans": "腾讯知识引擎国际版"
@@ -5077,7 +5077,7 @@
         "category": "model",
         "icon": "brainiall/packages/brainiall/_assets/icon.svg",
         "index_id": "brainiall___brainiall",
-        "install_count": 416,
+        "install_count": 417,
         "label": {
             "en_US": "Brainiall",
             "ja_JP": "Brainiall",
@@ -5246,7 +5246,7 @@
         "category": "model",
         "icon": "xiaoxiatongxue/packages/xiaoxia/_assets/icon.svg",
         "index_id": "xiaoxiatongxue___xiaoxia",
-        "install_count": 272,
+        "install_count": 274,
         "label": {
             "en_US": "Xiaoxia (小夏同学)",
             "zh_Hans": "小夏同学"
@@ -5286,7 +5286,7 @@
         "category": "model",
         "icon": "langgenius/packages/tokener-staging/_assets/tokener.svg",
         "index_id": "langgenius___tokener-staging",
-        "install_count": 264,
+        "install_count": 265,
         "label": {
             "en_US": "Tokener.ai (Staging)",
             "zh_Hans": "Tokener.ai（测试环境）"
@@ -5328,7 +5328,7 @@
         "category": "model",
         "icon": "continuum-ai-corp/packages/orcarouter/_assets/orcarouter_square.svg",
         "index_id": "continuum-ai-corp___orcarouter",
-        "install_count": 243,
+        "install_count": 244,
         "label": {
             "en_US": "OrcaRouter"
         },
@@ -5403,13 +5403,51 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Access 1,000+ AI models: text, image, video, audio and embeddings - through a single API key. One-click setup"
+        },
+        "category": "model",
+        "icon": "aimlapi/packages/aimlapi/_assets/icon.svg",
+        "index_id": "aimlapi___aimlapi",
+        "install_count": 217,
+        "label": {
+            "en_US": "aimlapi.com"
+        },
+        "latest_package_identifier": "aimlapi/aimlapi:0.0.9@95f2bdb5f24c1e6f6b50c1a6e71845e22be31d9f9aadfc68cabbc72ce893390c",
+        "latest_version": "0.0.9",
+        "name": "aimlapi",
+        "org": "aimlapi",
+        "plugin_id": "aimlapi/aimlapi",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/aimlapi.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/aimlapi/dify-aimlapi-plugin",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-08-25T01:39:50Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Cloudflare Workers AI — serverless inference across open models (Llama 3.3 70B, Llama 4 Scout, Qwen 2.5 Coder, DeepSeek R1) with a generous free tier.",
             "zh_Hans": "Cloudflare Workers AI — 通过开放的模型（Llama 3.3 70B、Llama 4 Scout、Qwen 2.5 Coder、DeepSeek R1）提供无服务器推理，并带有慷慨的免费额度。"
         },
         "category": "model",
         "icon": "puspoaditya/packages/cloudflare_workers_ai/_assets/icon_s_en.svg",
         "index_id": "puspoaditya___cloudflare_workers_ai",
-        "install_count": 211,
+        "install_count": 212,
         "label": {
             "en_US": "Cloudflare Workers AI",
             "zh_Hans": "Cloudflare Workers AI"
@@ -5479,44 +5517,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-09-18T01:41:59Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Access 1,000+ AI models: text, image, video, audio and embeddings - through a single API key. One-click setup"
-        },
-        "category": "model",
-        "icon": "aimlapi/packages/aimlapi/_assets/icon.svg",
-        "index_id": "aimlapi___aimlapi",
-        "install_count": 208,
-        "label": {
-            "en_US": "aimlapi.com"
-        },
-        "latest_package_identifier": "aimlapi/aimlapi:0.0.9@95f2bdb5f24c1e6f6b50c1a6e71845e22be31d9f9aadfc68cabbc72ce893390c",
-        "latest_version": "0.0.9",
-        "name": "aimlapi",
-        "org": "aimlapi",
-        "plugin_id": "aimlapi/aimlapi",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/aimlapi.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/aimlapi/dify-aimlapi-plugin",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-08-25T01:39:50Z"
     },
     {
         "badges": [],
@@ -5614,7 +5614,7 @@
         "category": "model",
         "icon": "qubridai/packages/qubridai/_assets/qubrid-chakra.svg",
         "index_id": "qubridai___qubridai",
-        "install_count": 199,
+        "install_count": 201,
         "label": {
             "en_US": "Qubrid AI",
             "zh_Hans": "Qubrid AI"
@@ -5694,7 +5694,7 @@
         "category": "model",
         "icon": "runware/packages/runware/_assets/icon.svg",
         "index_id": "runware___runware",
-        "install_count": 162,
+        "install_count": 164,
         "label": {
             "en_US": "Runware"
         },
@@ -5865,7 +5865,7 @@
         "category": "model",
         "icon": "tokenmix/packages/tokenmix/_assets/icon_small.svg",
         "index_id": "tokenmix___tokenmix",
-        "install_count": 150,
+        "install_count": 151,
         "label": {
             "en_US": "TokenMix",
             "zh_Hans": "TokenMix"
@@ -6025,7 +6025,7 @@
         "category": "model",
         "icon": "shisa-ai/packages/shisa_ai/_assets/shisa-icon.png",
         "index_id": "shisa-ai___shisa_ai",
-        "install_count": 124,
+        "install_count": 125,
         "label": {
             "en_US": "Shisa AI",
             "ja_JP": "Shisa AI"
@@ -6140,7 +6140,7 @@
         "category": "model",
         "icon": "runanywhereai/packages/wally/_assets/icon.svg",
         "index_id": "runanywhereai___wally",
-        "install_count": 114,
+        "install_count": 115,
         "label": {
             "en_US": "Wally"
         },
@@ -6179,7 +6179,7 @@
         "category": "model",
         "icon": "aimagine-life/packages/hubris/_assets/hubris.svg",
         "index_id": "aimagine-life___hubris",
-        "install_count": 109,
+        "install_count": 110,
         "label": {
             "en_US": "Hubris"
         },
@@ -6301,7 +6301,7 @@
         "category": "model",
         "icon": "xing61/packages/zzz-api/_assets/icon.svg",
         "index_id": "xing61___zzz-api",
-        "install_count": 88,
+        "install_count": 89,
         "label": {
             "en_US": "zzz-api",
             "ja_JP": "zzz-api",
@@ -6350,7 +6350,7 @@
         "category": "model",
         "icon": "tree-zby/packages/agent-hints/_assets/icon.svg",
         "index_id": "tree-zby___agent-hints",
-        "install_count": 83,
+        "install_count": 84,
         "label": {
             "en_US": "Agent Hints (Dynamo-compatible)",
             "zh_Hans": "Agent Hints锛堣皟搴︽彁绀猴級"
@@ -6464,6 +6464,44 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "OpenAI-compatible gateway to chat models from OpenAI, Anthropic, Google, DeepSeek, Z.ai and other labs. Each model costs 15–60% less than the list price of its lab."
+        },
+        "category": "model",
+        "icon": "aiapienthusiast/packages/cheaperinference/_assets/icon.svg",
+        "index_id": "aiapienthusiast___cheaperinference",
+        "install_count": 74,
+        "label": {
+            "en_US": "Cheaper Inference"
+        },
+        "latest_package_identifier": "aiapienthusiast/cheaperinference:0.0.1@1649c0c184456a53a706a29e82d52d8f0e9e925c4830db72bbbea06e09b34f97",
+        "latest_version": "0.0.1",
+        "name": "cheaperinference",
+        "org": "aiapienthusiast",
+        "plugin_id": "aiapienthusiast/cheaperinference",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/cheaperinference.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/aiapienthusiast/dify-plugin-cheaperinference",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-09-25T02:55:15Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Route chat completions through your NuRoute gateway — model \"auto\" lets NuRoute's routing engine pick the best model, or specify one directly.",
             "zh_Hans": "通过您的 NuRoute 网关路由聊天补全请求 — 模型 \"auto\" 让 NuRoute 的路由引擎选择最佳模型，也可以直接指定模型。"
         },
@@ -6499,44 +6537,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-09-17T01:22:23Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "OpenAI-compatible gateway to chat models from OpenAI, Anthropic, Google, DeepSeek, Z.ai and other labs. Each model costs 15–60% less than the list price of its lab."
-        },
-        "category": "model",
-        "icon": "aiapienthusiast/packages/cheaperinference/_assets/icon.svg",
-        "index_id": "aiapienthusiast___cheaperinference",
-        "install_count": 73,
-        "label": {
-            "en_US": "Cheaper Inference"
-        },
-        "latest_package_identifier": "aiapienthusiast/cheaperinference:0.0.1@1649c0c184456a53a706a29e82d52d8f0e9e925c4830db72bbbea06e09b34f97",
-        "latest_version": "0.0.1",
-        "name": "cheaperinference",
-        "org": "aiapienthusiast",
-        "plugin_id": "aiapienthusiast/cheaperinference",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/cheaperinference.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/aiapienthusiast/dify-plugin-cheaperinference",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-09-25T02:55:15Z"
     },
     {
         "badges": [],
@@ -6590,7 +6590,7 @@
         "category": "model",
         "icon": "graviti-ai/packages/tokenify/_assets/icon.svg",
         "index_id": "graviti-ai___tokenify",
-        "install_count": 71,
+        "install_count": 72,
         "label": {
             "en_US": "Tokenify"
         },
@@ -6619,6 +6619,48 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-10-07T12:09:57Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "Chat models from OpenAI, Anthropic, Google, xAI, DeepSeek, Qwen and more through the Wiro AI gateway, plus text to speech and speech to text models from ElevenLabs, Google, OpenAI Whisper and others, all with one API key. Context sizes, output limits, prices, voices and vision, document and tool support come filled in."
+        },
+        "category": "model",
+        "icon": "wiroai/packages/wiro/_assets/icon.png",
+        "index_id": "wiroai___wiro",
+        "install_count": 71,
+        "label": {
+            "en_US": "Wiro AI"
+        },
+        "latest_package_identifier": "wiroai/wiro:0.2.3@85379c2d9ee0d4c3bdf7f6f212cba85ca7d87b76e319b93c94fdf126f6f2b33a",
+        "latest_version": "0.2.3",
+        "name": "wiro",
+        "org": "wiroai",
+        "plugin_id": "wiroai/wiro",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/wiro.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/wiroai/Wiro-Dify-Plugin",
+        "status": "active",
+        "tags": [
+            {
+                "name": "agent"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-14T01:45:19Z"
     },
     {
         "badges": [],
@@ -6661,48 +6703,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-09-28T01:42:23Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Chat models from OpenAI, Anthropic, Google, xAI, DeepSeek, Qwen and more through the Wiro AI gateway, plus text to speech and speech to text models from ElevenLabs, Google, OpenAI Whisper and others, all with one API key. Context sizes, output limits, prices, voices and vision, document and tool support come filled in."
-        },
-        "category": "model",
-        "icon": "wiroai/packages/wiro/_assets/icon.png",
-        "index_id": "wiroai___wiro",
-        "install_count": 70,
-        "label": {
-            "en_US": "Wiro AI"
-        },
-        "latest_package_identifier": "wiroai/wiro:0.2.3@85379c2d9ee0d4c3bdf7f6f212cba85ca7d87b76e319b93c94fdf126f6f2b33a",
-        "latest_version": "0.2.3",
-        "name": "wiro",
-        "org": "wiroai",
-        "plugin_id": "wiroai/wiro",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/wiro.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/wiroai/Wiro-Dify-Plugin",
-        "status": "active",
-        "tags": [
-            {
-                "name": "agent"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-12-14T01:45:19Z"
     },
     {
         "badges": [],
@@ -6789,7 +6789,7 @@
         "category": "model",
         "icon": "bumo/packages/bumo_router/_assets/icon.png",
         "index_id": "bumo___bumo_router",
-        "install_count": 64,
+        "install_count": 65,
         "label": {
             "en_US": "Bumo Router",
             "zh_Hans": "不墨 Router"
@@ -6829,7 +6829,7 @@
         "category": "model",
         "icon": "modelflare/packages/modelflare/_assets/icon.svg",
         "index_id": "modelflare___modelflare",
-        "install_count": 62,
+        "install_count": 63,
         "label": {
             "en_US": "Modelflare",
             "zh_Hans": "Modelflare"
@@ -6868,7 +6868,7 @@
         "category": "model",
         "icon": "openlux/packages/openlux/_assets/icon.svg",
         "index_id": "openlux___openlux",
-        "install_count": 61,
+        "install_count": 62,
         "label": {
             "en_US": "OpenLux"
         },
@@ -6901,6 +6901,48 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-12-09T10:25:06Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "Chat and embedding models from OpenAI, Anthropic, Google, xAI and more through one ModAPI API key. Context sizes, output limits, prices, and vision and tool support come filled in."
+        },
+        "category": "model",
+        "icon": "modapi/packages/modapi/_assets/icon.png",
+        "index_id": "modapi___modapi",
+        "install_count": 60,
+        "label": {
+            "en_US": "ModAPI"
+        },
+        "latest_package_identifier": "modapi/modapi:0.1.2@99adfb3c0b5d4821de91adac81e5c4383baf5a733e069c23cc063b668923647d",
+        "latest_version": "0.1.2",
+        "name": "modapi",
+        "org": "modapi",
+        "plugin_id": "modapi/modapi",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/modapi.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/modapi-ai/dify-plugin",
+        "status": "active",
+        "tags": [
+            {
+                "name": "productivity"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-11T08:00:58Z"
     },
     {
         "badges": [],
@@ -6940,48 +6982,6 @@
             "authorized_category": "langgenius"
         },
         "version_updated_at": "2026-10-21T11:37:39Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Chat and embedding models from OpenAI, Anthropic, Google, xAI and more through one ModAPI API key. Context sizes, output limits, prices, and vision and tool support come filled in."
-        },
-        "category": "model",
-        "icon": "modapi/packages/modapi/_assets/icon.png",
-        "index_id": "modapi___modapi",
-        "install_count": 59,
-        "label": {
-            "en_US": "ModAPI"
-        },
-        "latest_package_identifier": "modapi/modapi:0.1.2@99adfb3c0b5d4821de91adac81e5c4383baf5a733e069c23cc063b668923647d",
-        "latest_version": "0.1.2",
-        "name": "modapi",
-        "org": "modapi",
-        "plugin_id": "modapi/modapi",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/modapi.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/modapi-ai/dify-plugin",
-        "status": "active",
-        "tags": [
-            {
-                "name": "productivity"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-12-11T08:00:58Z"
     },
     {
         "badges": [],
@@ -7066,6 +7066,48 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Use hundreds of chat models from OpenAI, Anthropic, Google, DeepSeek, Qwen and more in Dify with one MartLLM key, at list price or less."
+        },
+        "category": "model",
+        "icon": "uberllm/packages/uberllm/_assets/icon.svg",
+        "index_id": "uberllm___uberllm",
+        "install_count": 55,
+        "label": {
+            "en_US": "MartLLM"
+        },
+        "latest_package_identifier": "uberllm/uberllm:0.0.3@0e44d72006ebbc8f5f40e16fa394284c86608f7715e99428e65b3e26d664caae",
+        "latest_version": "0.0.3",
+        "name": "uberllm",
+        "org": "uberllm",
+        "plugin_id": "uberllm/uberllm",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/uberllm.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/al-global-tech/dify-plugin-uberllm",
+        "status": "active",
+        "tags": [
+            {
+                "name": "agent"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-11-26T01:15:07Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "ZToken Pro, Same Model. Lower Cost.A stable and cost-effective LLM API platform. ZToken aggregates global AI models through official compliant channels. Guaranteeing absolute purity while helping you reduce costs by 20%-50%.",
             "zh_Hans": "ZToken Pro, Same Model. Lower Cost.稳定省钱的大模型API接口服务平台。ZToken聚合全球AI模型，官方合规渠道，拒绝掺水，在保障绝对纯正的前提下，帮您降本 20%-50%。"
         },
@@ -7113,48 +7155,6 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Use hundreds of chat models from OpenAI, Anthropic, Google, DeepSeek, Qwen and more in Dify with one MartLLM key, at list price or less."
-        },
-        "category": "model",
-        "icon": "uberllm/packages/uberllm/_assets/icon.svg",
-        "index_id": "uberllm___uberllm",
-        "install_count": 54,
-        "label": {
-            "en_US": "MartLLM"
-        },
-        "latest_package_identifier": "uberllm/uberllm:0.0.3@0e44d72006ebbc8f5f40e16fa394284c86608f7715e99428e65b3e26d664caae",
-        "latest_version": "0.0.3",
-        "name": "uberllm",
-        "org": "uberllm",
-        "plugin_id": "uberllm/uberllm",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/uberllm.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/al-global-tech/dify-plugin-uberllm",
-        "status": "active",
-        "tags": [
-            {
-                "name": "agent"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-11-26T01:15:07Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "Use open models on Keln in Dify through an OpenAI-compatible API, with tool calling, image input and reasoning control."
         },
         "category": "model",
@@ -7197,50 +7197,12 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "One API key for Claude, GPT, Gemini, DeepSeek, GLM, Kimi, and Qwen models through TeamoRouter's OpenAI-compatible API."
-        },
-        "category": "model",
-        "icon": "teamorouter/packages/teamorouter/_assets/icon.svg",
-        "index_id": "teamorouter___teamorouter",
-        "install_count": 49,
-        "label": {
-            "en_US": "TeamoRouter"
-        },
-        "latest_package_identifier": "teamorouter/teamorouter:0.1.0@c1c3e6f2b88e517c49e08fabf9633ae1f658933771a683c8525144506387011d",
-        "latest_version": "0.1.0",
-        "name": "teamorouter",
-        "org": "teamorouter",
-        "plugin_id": "teamorouter/teamorouter",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/teamorouter.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/2867297362mjb-sketch/teamorouter-dify-plugin",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-11-10T01:42:15Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "Use chat models from DeepSeek, Doubao Seed, Gemini, GPT, Grok, Kimi, GLM and more in Dify through the HopBase AI gateway's OpenAI-compatible API, with one API key."
         },
         "category": "model",
         "icon": "hopbase/packages/hopbase/_assets/icon.svg",
         "index_id": "hopbase___hopbase",
-        "install_count": 47,
+        "install_count": 50,
         "label": {
             "en_US": "HopBase"
         },
@@ -7277,12 +7239,50 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "One API key for Claude, GPT, Gemini, DeepSeek, GLM, Kimi, and Qwen models through TeamoRouter's OpenAI-compatible API."
+        },
+        "category": "model",
+        "icon": "teamorouter/packages/teamorouter/_assets/icon.svg",
+        "index_id": "teamorouter___teamorouter",
+        "install_count": 50,
+        "label": {
+            "en_US": "TeamoRouter"
+        },
+        "latest_package_identifier": "teamorouter/teamorouter:0.1.0@c1c3e6f2b88e517c49e08fabf9633ae1f658933771a683c8525144506387011d",
+        "latest_version": "0.1.0",
+        "name": "teamorouter",
+        "org": "teamorouter",
+        "plugin_id": "teamorouter/teamorouter",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/teamorouter.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/2867297362mjb-sketch/teamorouter-dify-plugin",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-11-10T01:42:15Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Gisoo is an OpenAI-compatible AI API. One prepaid key reaches Claude, GPT, Gemini, DeepSeek and Qwen chat models, embeddings, speech-to-text and text-to-speech."
         },
         "category": "model",
         "icon": "gisoo/packages/gisoo/_assets/icon.svg",
         "index_id": "gisoo___gisoo",
-        "install_count": 46,
+        "install_count": 47,
         "label": {
             "en_US": "Gisoo"
         },
@@ -7598,6 +7598,50 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "One OpenAI-compatible API key for Claude, GPT, Gemini, DeepSeek, Kimi and GLM models, with per-key spending caps, automatic failover across free upstreams and content filtering.",
+            "zh_Hans": "一个 OpenAI 兼容 API Key 使用 Claude、GPT、Gemini、DeepSeek、Kimi 与 GLM 模型，支持按密钥设置消费上限、免费线路多上游自动切换与内容过滤。"
+        },
+        "category": "model",
+        "icon": "onomeo/packages/onomeo/_assets/icon_small.svg",
+        "index_id": "onomeo___onomeo",
+        "install_count": 39,
+        "label": {
+            "en_US": "onomeo",
+            "zh_Hans": "onomeo"
+        },
+        "latest_package_identifier": "onomeo/onomeo:0.0.1@7893efe18d0818df36b10ae0220008990cc33d42bb81bc3c5030beee3c08c553",
+        "latest_version": "0.0.1",
+        "name": "onomeo",
+        "org": "onomeo",
+        "plugin_id": "onomeo/onomeo",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/onomeo.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/Owaid0723666/dify-plugin-onomeo",
+        "status": "active",
+        "tags": [
+            {
+                "name": "other"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-11-26T01:16:00Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Liquid Inference is an auction exchange for LLM inference. Providers compete for each request, and you pay for the tokens used."
         },
         "category": "model",
@@ -7636,95 +7680,13 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "One OpenAI-compatible API key for Claude, GPT, Gemini, DeepSeek, Kimi and GLM models, with per-key spending caps, automatic failover across free upstreams and content filtering.",
-            "zh_Hans": "一个 OpenAI 兼容 API Key 使用 Claude、GPT、Gemini、DeepSeek、Kimi 与 GLM 模型，支持按密钥设置消费上限、免费线路多上游自动切换与内容过滤。"
-        },
-        "category": "model",
-        "icon": "onomeo/packages/onomeo/_assets/icon_small.svg",
-        "index_id": "onomeo___onomeo",
-        "install_count": 38,
-        "label": {
-            "en_US": "onomeo",
-            "zh_Hans": "onomeo"
-        },
-        "latest_package_identifier": "onomeo/onomeo:0.0.1@7893efe18d0818df36b10ae0220008990cc33d42bb81bc3c5030beee3c08c553",
-        "latest_version": "0.0.1",
-        "name": "onomeo",
-        "org": "onomeo",
-        "plugin_id": "onomeo/onomeo",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/onomeo.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/Owaid0723666/dify-plugin-onomeo",
-        "status": "active",
-        "tags": [
-            {
-                "name": "other"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-11-26T01:16:00Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Realistic AI voices for your Dify apps. 500+ voices in 150+ languages and accents, plus your own cloned voices."
-        },
-        "category": "model",
-        "icon": "lazybird/packages/lazybird/_assets/icon.svg",
-        "index_id": "lazybird___lazybird",
-        "install_count": 36,
-        "label": {
-            "en_US": "Lazybird"
-        },
-        "latest_package_identifier": "lazybird/lazybird:0.0.1@ede7ac42e9100be541625ff451d9604e199e05870ce8c76306d36c784adb88ec",
-        "latest_version": "0.0.1",
-        "name": "lazybird",
-        "org": "lazybird",
-        "plugin_id": "lazybird/lazybird",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/lazybird.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/lazybirdai/dify-plugin-lazybird",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-10-31T05:47:26Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "OpenAI-compatible AI gateway with Turkey-hosted models and global providers (OpenAI, Anthropic, Google, DeepSeek, MiniMax and more) behind one API key.",
             "zh_Hans": "OpenAI 兼容的 AI 网关，通过一个 API Key 提供土耳其本地托管模型以及 OpenAI、Anthropic、Google、DeepSeek、MiniMax 等全球模型。"
         },
         "category": "model",
         "icon": "knowhycodata/packages/llmtr/_assets/icon_small.svg",
         "index_id": "knowhycodata___llmtr",
-        "install_count": 36,
+        "install_count": 37,
         "label": {
             "en_US": "LLMTR",
             "zh_Hans": "LLMTR"
@@ -7767,7 +7729,7 @@
         "category": "model",
         "icon": "mdbadsha/packages/tokensbd/_assets/icon.svg",
         "index_id": "mdbadsha___tokensbd",
-        "install_count": 36,
+        "install_count": 37,
         "label": {
             "en_US": "tokens.bd"
         },
@@ -7796,6 +7758,44 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-11-22T09:06:17Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "Realistic AI voices for your Dify apps. 500+ voices in 150+ languages and accents, plus your own cloned voices."
+        },
+        "category": "model",
+        "icon": "lazybird/packages/lazybird/_assets/icon.svg",
+        "index_id": "lazybird___lazybird",
+        "install_count": 36,
+        "label": {
+            "en_US": "Lazybird"
+        },
+        "latest_package_identifier": "lazybird/lazybird:0.0.1@ede7ac42e9100be541625ff451d9604e199e05870ce8c76306d36c784adb88ec",
+        "latest_version": "0.0.1",
+        "name": "lazybird",
+        "org": "lazybird",
+        "plugin_id": "lazybird/lazybird",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/lazybird.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/lazybirdai/dify-plugin-lazybird",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-10-31T05:47:26Z"
     },
     {
         "badges": [],
@@ -7834,6 +7834,50 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-10-28T01:38:05Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "Prepaid OpenAI-compatible API for Claude, GPT, Gemini, Grok, Qwen and Kimi models behind one API key, each model checked against its maker's own endpoint.",
+            "zh_Hans": "预充值的 OpenAI 兼容 API，一个 API Key 使用 Claude、GPT、Gemini、Grok、Qwen 与 Kimi 模型，每个模型都对照厂商自己的接口做过核验。"
+        },
+        "category": "model",
+        "icon": "aigrow/packages/aigrow/_assets/icon_small.svg",
+        "index_id": "aigrow___aigrow",
+        "install_count": 35,
+        "label": {
+            "en_US": "AIGROW",
+            "zh_Hans": "AIGROW"
+        },
+        "latest_package_identifier": "aigrow/aigrow:0.0.1@f65d265b691ed4433427a443781827a5de76fdc57f411575fcea5b4545c069e7",
+        "latest_version": "0.0.1",
+        "name": "aigrow",
+        "org": "aigrow",
+        "plugin_id": "aigrow/aigrow",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/aigrow.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/guglielmo-io/dify-plugin-aigrow",
+        "status": "active",
+        "tags": [
+            {
+                "name": "other"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-11-22T09:05:59Z"
     },
     {
         "badges": [],
@@ -7882,50 +7926,6 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Prepaid OpenAI-compatible API for Claude, GPT, Gemini, Grok, Qwen and Kimi models behind one API key, each model checked against its maker's own endpoint.",
-            "zh_Hans": "预充值的 OpenAI 兼容 API，一个 API Key 使用 Claude、GPT、Gemini、Grok、Qwen 与 Kimi 模型，每个模型都对照厂商自己的接口做过核验。"
-        },
-        "category": "model",
-        "icon": "aigrow/packages/aigrow/_assets/icon_small.svg",
-        "index_id": "aigrow___aigrow",
-        "install_count": 34,
-        "label": {
-            "en_US": "AIGROW",
-            "zh_Hans": "AIGROW"
-        },
-        "latest_package_identifier": "aigrow/aigrow:0.0.1@f65d265b691ed4433427a443781827a5de76fdc57f411575fcea5b4545c069e7",
-        "latest_version": "0.0.1",
-        "name": "aigrow",
-        "org": "aigrow",
-        "plugin_id": "aigrow/aigrow",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/aigrow.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/guglielmo-io/dify-plugin-aigrow",
-        "status": "active",
-        "tags": [
-            {
-                "name": "other"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-11-22T09:05:59Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "OpenAI-compatible chat models from every major vendor through one CrowLLM key, with a zero-rated free model shelf."
         },
         "category": "model",
@@ -7964,6 +7964,50 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-11-24T02:01:19Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "Claude, GPT, Gemini and DeepSeek chat models under one API key through API Store's OpenAI-compatible API, with tool calling, image and PDF input, reasoning effort and streaming.",
+            "zh_Hans": "通过 API Store 的 OpenAI 兼容接口，用一个 API Key 调用 Claude、GPT、Gemini 和 DeepSeek 对话模型，支持工具调用、图片和 PDF 输入、推理强度与流式输出。"
+        },
+        "category": "model",
+        "icon": "apistore/packages/apistore/_assets/icon.png",
+        "index_id": "apistore___apistore",
+        "install_count": 33,
+        "label": {
+            "en_US": "API Store",
+            "zh_Hans": "API Store"
+        },
+        "latest_package_identifier": "apistore/apistore:0.0.1@6cff88fac9a915b39a752a328895f0116316f6a02ca358154f92a9769e35d8c1",
+        "latest_version": "0.0.1",
+        "name": "apistore",
+        "org": "apistore",
+        "plugin_id": "apistore/apistore",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/apistore.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/han-peacom/dify-plugin-apistore",
+        "status": "active",
+        "tags": [
+            {
+                "name": "agent"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-11-25T01:18:23Z"
     },
     {
         "badges": [],
@@ -8008,35 +8052,35 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Claude, GPT, Gemini and DeepSeek chat models under one API key through API Store's OpenAI-compatible API, with tool calling, image and PDF input, reasoning effort and streaming.",
-            "zh_Hans": "通过 API Store 的 OpenAI 兼容接口，用一个 API Key 调用 Claude、GPT、Gemini 和 DeepSeek 对话模型，支持工具调用、图片和 PDF 输入、推理强度与流式输出。"
+            "en_US": "Claude, Gemini, GPT, DeepSeek and GLM models through one OpenAI-compatible API key.",
+            "zh_Hans": "一个 OpenAI 兼容的 API Key 调用 Claude、Gemini、GPT、DeepSeek 和 GLM 模型。"
         },
         "category": "model",
-        "icon": "apistore/packages/apistore/_assets/icon.png",
-        "index_id": "apistore___apistore",
+        "icon": "worldrouter/packages/worldrouter/_assets/worldrouter.svg",
+        "index_id": "worldrouter___worldrouter",
         "install_count": 32,
         "label": {
-            "en_US": "API Store",
-            "zh_Hans": "API Store"
+            "en_US": "WorldRouter",
+            "zh_Hans": "WorldRouter"
         },
-        "latest_package_identifier": "apistore/apistore:0.0.1@6cff88fac9a915b39a752a328895f0116316f6a02ca358154f92a9769e35d8c1",
+        "latest_package_identifier": "worldrouter/worldrouter:0.0.1@f50c55f783905ca198402d5e5a786557251ee5e3723fc928521b879567d4f5be",
         "latest_version": "0.0.1",
-        "name": "apistore",
-        "org": "apistore",
-        "plugin_id": "apistore/apistore",
+        "name": "worldrouter",
+        "org": "worldrouter",
+        "plugin_id": "worldrouter/worldrouter",
         "plugins": {
             "agent_strategies": null,
             "datasources": null,
             "endpoints": null,
             "models": [
-                "provider/apistore.yaml"
+                "provider/worldrouter.yaml"
             ],
             "tools": null,
             "triggers": null
         },
         "privacy_options": "",
         "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/han-peacom/dify-plugin-apistore",
+        "repository": "https://github.com/Opgeek-1/worldrouter-dify-plugin",
         "status": "active",
         "tags": [
             {
@@ -8047,7 +8091,7 @@
         "verification": {
             "authorized_category": "community"
         },
-        "version_updated_at": "2026-11-25T01:18:23Z"
+        "version_updated_at": "2026-11-25T13:51:23Z"
     },
     {
         "badges": [],
@@ -8092,50 +8136,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-11-24T02:00:25Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Claude, Gemini, GPT, DeepSeek and GLM models through one OpenAI-compatible API key.",
-            "zh_Hans": "一个 OpenAI 兼容的 API Key 调用 Claude、Gemini、GPT、DeepSeek 和 GLM 模型。"
-        },
-        "category": "model",
-        "icon": "worldrouter/packages/worldrouter/_assets/worldrouter.svg",
-        "index_id": "worldrouter___worldrouter",
-        "install_count": 31,
-        "label": {
-            "en_US": "WorldRouter",
-            "zh_Hans": "WorldRouter"
-        },
-        "latest_package_identifier": "worldrouter/worldrouter:0.0.1@f50c55f783905ca198402d5e5a786557251ee5e3723fc928521b879567d4f5be",
-        "latest_version": "0.0.1",
-        "name": "worldrouter",
-        "org": "worldrouter",
-        "plugin_id": "worldrouter/worldrouter",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/worldrouter.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/Opgeek-1/worldrouter-dify-plugin",
-        "status": "active",
-        "tags": [
-            {
-                "name": "agent"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-11-25T13:51:23Z"
     },
     {
         "badges": [],
@@ -8187,7 +8187,7 @@
         "category": "model",
         "icon": "straitly/packages/straitly/_assets/straitly.svg",
         "index_id": "straitly___straitly",
-        "install_count": 28,
+        "install_count": 29,
         "label": {
             "en_US": "Straitly"
         },
@@ -8402,7 +8402,7 @@
         "category": "model",
         "icon": "brocoding/packages/brocoding/_assets/icon.svg",
         "index_id": "brocoding___brocoding",
-        "install_count": 19,
+        "install_count": 20,
         "label": {
             "en_US": "Brocoding",
             "ja_JP": "Brocoding",
@@ -8438,6 +8438,50 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-12-07T03:17:28Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "1M-context uncensored open-weight FP8 models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with automatic prefix caching and zero data retention from Lunomi.",
+            "zh_Hans": "来自 Lunomi 的 1M 上下文无审查开源权重 FP8 模型（DeepSeek V4.1 Flash、Qwen4 35B-A3B），支持自动前缀缓存与零数据留存。"
+        },
+        "category": "model",
+        "icon": "slatesys/packages/lunomi/_assets/lunomi.svg",
+        "index_id": "slatesys___lunomi",
+        "install_count": 18,
+        "label": {
+            "en_US": "Lunomi",
+            "zh_Hans": "Lunomi"
+        },
+        "latest_package_identifier": "slatesys/lunomi:0.0.1@39db11c6b4249fdf769153e4767617f85dd0d537cb686d5577270d8655fc680b",
+        "latest_version": "0.0.1",
+        "name": "lunomi",
+        "org": "slatesys",
+        "plugin_id": "slatesys/lunomi",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/lunomi.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/slatesys/dify-lunomi-plugin",
+        "status": "active",
+        "tags": [
+            {
+                "name": "agent"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-09T06:06:58Z"
     },
     {
         "badges": [],
@@ -8480,50 +8524,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-12-11T08:39:33Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "1M-context uncensored open-weight FP8 models (DeepSeek V4.1 Flash, Qwen4 35B-A3B) with automatic prefix caching and zero data retention from Lunomi.",
-            "zh_Hans": "来自 Lunomi 的 1M 上下文无审查开源权重 FP8 模型（DeepSeek V4.1 Flash、Qwen4 35B-A3B），支持自动前缀缓存与零数据留存。"
-        },
-        "category": "model",
-        "icon": "slatesys/packages/lunomi/_assets/lunomi.svg",
-        "index_id": "slatesys___lunomi",
-        "install_count": 17,
-        "label": {
-            "en_US": "Lunomi",
-            "zh_Hans": "Lunomi"
-        },
-        "latest_package_identifier": "slatesys/lunomi:0.0.1@39db11c6b4249fdf769153e4767617f85dd0d537cb686d5577270d8655fc680b",
-        "latest_version": "0.0.1",
-        "name": "lunomi",
-        "org": "slatesys",
-        "plugin_id": "slatesys/lunomi",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/lunomi.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/slatesys/dify-lunomi-plugin",
-        "status": "active",
-        "tags": [
-            {
-                "name": "agent"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-12-09T06:06:58Z"
     },
     {
         "badges": [],
@@ -8698,6 +8698,57 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Ad-subsidized, OpenAI-compatible LLM gateway for end-user applications. Permanent $0 free tier with no credit card required.",
+            "ja_JP": "エンドユーザーアプリ向けの OpenAI 互換 LLM ゲートウェイ。クレジットカード不要の永久無料枠。",
+            "pt_BR": "Gateway LLM compatível com OpenAI para aplicativos de usuário final. Plano gratuito permanente sem cartão de crédito.",
+            "zh_Hans": "面向终端用户应用的 OpenAI 兼容免费 LLM 网关，永久免费，无需信用卡。"
+        },
+        "category": "model",
+        "icon": "kado-so/packages/kado/_assets/icon.svg",
+        "index_id": "kado-so___kado",
+        "install_count": 13,
+        "label": {
+            "en_US": "Kado",
+            "ja_JP": "Kado",
+            "pt_BR": "Kado",
+            "zh_Hans": "Kado"
+        },
+        "latest_package_identifier": "kado-so/kado:0.1.1@d87585cef6c84b8b061f9a19c908e122098403415b0c7c355d8fc1a98c582e06",
+        "latest_version": "0.1.1",
+        "name": "kado",
+        "org": "kado-so",
+        "plugin_id": "kado-so/kado",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/kado.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/kado-so/dify-plugin",
+        "status": "active",
+        "tags": [
+            {
+                "name": "productivity"
+            },
+            {
+                "name": "utilities"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-17T01:13:41Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Unified OpenAI-compatible LLM and text embedding provider for X-APIKEY (x-apikey.com), featuring live-synced model pricing, cache-aware cost metering, optional fallback failover, and bounded retries."
         },
         "category": "model",
@@ -8736,6 +8787,50 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-12-11T08:19:17Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "First-party model provider for Nodecode Cyber v1 (1M-context abliterated DeepSeek V4.1 Flash with memory-only ZDR, native reasoning stream, cached-input metering, retry resilience, and per-request cost caps).",
+            "zh_Hans": "Nodecode Cyber v1 第一方模型提供方插件（1M 上下文免审查 DeepSeek V4.1 Flash，支持内存级零数据留存 ZDR、原生推理流、缓存输入计费、重试容错与单次请求费用上限）。"
+        },
+        "category": "model",
+        "icon": "nodecode/packages/nodecode/_assets/nodecode.svg",
+        "index_id": "nodecode___nodecode",
+        "install_count": 12,
+        "label": {
+            "en_US": "Nodecode",
+            "zh_Hans": "Nodecode"
+        },
+        "latest_package_identifier": "nodecode/nodecode:0.1.0@8477d4ee9e2c642f91daaa7684f0af900292108682d77e2d2365387745833e9b",
+        "latest_version": "0.1.0",
+        "name": "nodecode",
+        "org": "nodecode",
+        "plugin_id": "nodecode/nodecode",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/nodecode.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/nodecode-ai/nodecode-dify-plugin",
+        "status": "active",
+        "tags": [
+            {
+                "name": "agent"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-08T08:36:45Z"
     },
     {
         "badges": [],
@@ -8780,101 +8875,6 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-12-15T05:47:31Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "First-party model provider for Nodecode Cyber v1 (1M-context abliterated DeepSeek V4.1 Flash with memory-only ZDR, native reasoning stream, cached-input metering, retry resilience, and per-request cost caps).",
-            "zh_Hans": "Nodecode Cyber v1 第一方模型提供方插件（1M 上下文免审查 DeepSeek V4.1 Flash，支持内存级零数据留存 ZDR、原生推理流、缓存输入计费、重试容错与单次请求费用上限）。"
-        },
-        "category": "model",
-        "icon": "nodecode/packages/nodecode/_assets/nodecode.svg",
-        "index_id": "nodecode___nodecode",
-        "install_count": 11,
-        "label": {
-            "en_US": "Nodecode",
-            "zh_Hans": "Nodecode"
-        },
-        "latest_package_identifier": "nodecode/nodecode:0.1.0@8477d4ee9e2c642f91daaa7684f0af900292108682d77e2d2365387745833e9b",
-        "latest_version": "0.1.0",
-        "name": "nodecode",
-        "org": "nodecode",
-        "plugin_id": "nodecode/nodecode",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/nodecode.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/nodecode-ai/nodecode-dify-plugin",
-        "status": "active",
-        "tags": [
-            {
-                "name": "agent"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-12-08T08:36:45Z"
-    },
-    {
-        "badges": [],
-        "brief": {
-            "en_US": "Ad-subsidized, OpenAI-compatible LLM gateway for end-user applications. Permanent $0 free tier with no credit card required.",
-            "ja_JP": "エンドユーザーアプリ向けの OpenAI 互換 LLM ゲートウェイ。クレジットカード不要の永久無料枠。",
-            "pt_BR": "Gateway LLM compatível com OpenAI para aplicativos de usuário final. Plano gratuito permanente sem cartão de crédito.",
-            "zh_Hans": "面向终端用户应用的 OpenAI 兼容免费 LLM 网关，永久免费，无需信用卡。"
-        },
-        "category": "model",
-        "icon": "kado-so/packages/kado/_assets/icon.svg",
-        "index_id": "kado-so___kado",
-        "install_count": 11,
-        "label": {
-            "en_US": "Kado",
-            "ja_JP": "Kado",
-            "pt_BR": "Kado",
-            "zh_Hans": "Kado"
-        },
-        "latest_package_identifier": "kado-so/kado:0.1.0@41db40e172461a86a1a32f0c5493856f5a1409481eba1219587ebd503236b0c5",
-        "latest_version": "0.1.0",
-        "name": "kado",
-        "org": "kado-so",
-        "plugin_id": "kado-so/kado",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/kado.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/kado-so/dify-plugin",
-        "status": "active",
-        "tags": [
-            {
-                "name": "productivity"
-            },
-            {
-                "name": "utilities"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-12-08T13:00:23Z"
     },
     {
         "badges": [],
@@ -8965,6 +8965,48 @@
     {
         "badges": [],
         "brief": {
+            "en_US": "Use Claude, GPT, Gemini, DeepSeek, GLM and more from ModelTunnel in Dify with one API key."
+        },
+        "category": "model",
+        "icon": "modeltunnel/packages/modeltunnel/_assets/icon.svg",
+        "index_id": "modeltunnel___modeltunnel",
+        "install_count": 6,
+        "label": {
+            "en_US": "ModelTunnel"
+        },
+        "latest_package_identifier": "modeltunnel/modeltunnel:0.0.1@5f7caf3d3ae31e968704abe0baa3c1eb13d8f98d3e0864beb4a721fee6f1fe7e",
+        "latest_version": "0.0.1",
+        "name": "modeltunnel",
+        "org": "modeltunnel",
+        "plugin_id": "modeltunnel/modeltunnel",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/modeltunnel.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/redwoo/dify-plugin-modeltunnel",
+        "status": "active",
+        "tags": [
+            {
+                "name": "agent"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-14T03:18:15Z"
+    },
+    {
+        "badges": [],
+        "brief": {
             "en_US": "Hard spending limits for AI apps: every model call is checked against your MarginGate key's budgets before it is sent, and its exact cost shows up per app on your MarginGate dashboard."
         },
         "category": "model",
@@ -9007,54 +9049,12 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Use Claude, GPT, Gemini, DeepSeek, GLM and more from ModelTunnel in Dify with one API key."
-        },
-        "category": "model",
-        "icon": "modeltunnel/packages/modeltunnel/_assets/icon.svg",
-        "index_id": "modeltunnel___modeltunnel",
-        "install_count": 5,
-        "label": {
-            "en_US": "ModelTunnel"
-        },
-        "latest_package_identifier": "modeltunnel/modeltunnel:0.0.1@5f7caf3d3ae31e968704abe0baa3c1eb13d8f98d3e0864beb4a721fee6f1fe7e",
-        "latest_version": "0.0.1",
-        "name": "modeltunnel",
-        "org": "modeltunnel",
-        "plugin_id": "modeltunnel/modeltunnel",
-        "plugins": {
-            "agent_strategies": null,
-            "datasources": null,
-            "endpoints": null,
-            "models": [
-                "provider/modeltunnel.yaml"
-            ],
-            "tools": null,
-            "triggers": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "https://github.com/redwoo/dify-plugin-modeltunnel",
-        "status": "active",
-        "tags": [
-            {
-                "name": "agent"
-            }
-        ],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2026-12-14T03:18:15Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "WowRouter is an OpenAI-compatible LLM router with many free models. One API key routes to models from many providers, with an optional in-plugin fallback model."
         },
         "category": "model",
         "icon": "wowrouter/packages/wowrouter/_assets/icon.svg",
         "index_id": "wowrouter___wowrouter",
-        "install_count": 3,
+        "install_count": 4,
         "label": {
             "en_US": "WowRouter"
         },
@@ -9087,5 +9087,53 @@
             "authorized_category": "community"
         },
         "version_updated_at": "2026-12-15T08:24:56Z"
+    },
+    {
+        "badges": [],
+        "brief": {
+            "en_US": "Tokenlane chat and embedding models for business workspaces",
+            "ja_JP": "Tokenlane chat and embedding models for business workspaces",
+            "pt_BR": "Tokenlane chat and embedding models for business workspaces",
+            "zh_Hans": "Tokenlane chat and embedding models for business workspaces"
+        },
+        "category": "model",
+        "icon": "tokenlane/packages/tokenlane/_assets/icon.svg",
+        "index_id": "tokenlane___tokenlane",
+        "install_count": 2,
+        "label": {
+            "en_US": "Tokenlane",
+            "ja_JP": "Tokenlane",
+            "pt_BR": "Tokenlane",
+            "zh_Hans": "Tokenlane"
+        },
+        "latest_package_identifier": "tokenlane/tokenlane:0.1.0@f0a80edb245cabef85c7959d4b9d7967be428421b771b231e10c890420b61cd3",
+        "latest_version": "0.1.0",
+        "name": "tokenlane",
+        "org": "tokenlane",
+        "plugin_id": "tokenlane/tokenlane",
+        "plugins": {
+            "agent_strategies": null,
+            "datasources": null,
+            "endpoints": null,
+            "models": [
+                "provider/tokenlane.yaml"
+            ],
+            "tools": null,
+            "triggers": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "https://github.com/dpa-plus/dify-tokenlane",
+        "status": "active",
+        "tags": [
+            {
+                "name": "business"
+            }
+        ],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2026-12-17T01:16:28Z"
     }
 ]
