@@ -10,7 +10,7 @@
         "category": "extension",
         "icon": "langgenius/packages/oaicompat_dify_app/_assets/icon.svg",
         "index_id": "langgenius___oaicompat_dify_app",
-        "install_count": 55752,
+        "install_count": 55956,
         "label": {
             "en_US": "OpenAI Compatible Dify App",
             "ja_JP": "OpenAI Compatible Dify App",
@@ -52,7 +52,7 @@
         "category": "extension",
         "icon": "hjlarry/packages/mcp-server/_assets/icon.svg",
         "index_id": "hjlarry___mcp-server",
-        "install_count": 53422,
+        "install_count": 53443,
         "label": {
             "en_US": "MCP server"
         },
@@ -91,7 +91,7 @@
         "category": "extension",
         "icon": "langgenius/packages/oaicompat_dify_model/_assets/icon.svg",
         "index_id": "langgenius___oaicompat_dify_model",
-        "install_count": 21109,
+        "install_count": 21156,
         "label": {
             "en_US": "OpenAI Compatible Dify Models",
             "ja_JP": "OpenAI Compatible Dify Models",
@@ -127,44 +127,6 @@
     {
         "badges": [],
         "brief": {
-            "en_US": "Convert your Dify tools's API to MCP compatible API (Note: must dify 1.2.0+)",
-            "zh_Hans": "将您的Dify工具的API转换为MCP兼容API（注：必须 dify 1.2.0+）"
-        },
-        "category": "extension",
-        "icon": "junjiem/packages/mcp_compat_dify_tools/_assets/icon.svg",
-        "index_id": "junjiem___mcp_compat_dify_tools",
-        "install_count": 18928,
-        "label": {
-            "en_US": "MCP Compatible Dify Tools",
-            "zh_Hans": "MCP Compatible Dify Tools"
-        },
-        "latest_package_identifier": "junjiem/mcp_compat_dify_tools:0.1.1@e6e0ae3c135ab0edcc69d7d15fd950db8cd43ba398b415a56a0556a4f7b2ed05",
-        "latest_version": "0.1.1",
-        "name": "mcp_compat_dify_tools",
-        "org": "junjiem",
-        "plugin_id": "junjiem/mcp_compat_dify_tools",
-        "plugins": {
-            "agent_strategies": null,
-            "endpoints": [
-                "group/mcp_compat_dify_tools.yaml"
-            ],
-            "models": null,
-            "tools": null
-        },
-        "privacy_options": "",
-        "privacy_policy": "PRIVACY.md",
-        "repository": "",
-        "status": "active",
-        "tags": [],
-        "type": "plugin",
-        "verification": {
-            "authorized_category": "community"
-        },
-        "version_updated_at": "2025-06-10T14:48:18Z"
-    },
-    {
-        "badges": [],
-        "brief": {
             "en_US": "Receive Enterprise WeChat callbacks as an endpoint and reply through Dify apps, similar to Slack Bot.",
             "ja_JP": "企業微信のコールバックを受信し、Dify アプリで応答できる Bot プラグインです。",
             "zh_Hans": "将企业微信回调接入 Dify，可调用 App/Agent 回复用户，类似 Slack Bot。"
@@ -172,7 +134,7 @@
         "category": "extension",
         "icon": "langgenius/packages/wecom-bot/_assets/icon.svg",
         "index_id": "langgenius___wecom-bot",
-        "install_count": 18877,
+        "install_count": 18976,
         "label": {
             "en_US": "WeCom Bot",
             "ja_JP": "WeCom Bot",
@@ -205,6 +167,44 @@
         "version_updated_at": "2026-12-16T15:39:06Z"
     },
     {
+        "badges": [],
+        "brief": {
+            "en_US": "Convert your Dify tools's API to MCP compatible API (Note: must dify 1.2.0+)",
+            "zh_Hans": "将您的Dify工具的API转换为MCP兼容API（注：必须 dify 1.2.0+）"
+        },
+        "category": "extension",
+        "icon": "junjiem/packages/mcp_compat_dify_tools/_assets/icon.svg",
+        "index_id": "junjiem___mcp_compat_dify_tools",
+        "install_count": 18938,
+        "label": {
+            "en_US": "MCP Compatible Dify Tools",
+            "zh_Hans": "MCP Compatible Dify Tools"
+        },
+        "latest_package_identifier": "junjiem/mcp_compat_dify_tools:0.1.1@e6e0ae3c135ab0edcc69d7d15fd950db8cd43ba398b415a56a0556a4f7b2ed05",
+        "latest_version": "0.1.1",
+        "name": "mcp_compat_dify_tools",
+        "org": "junjiem",
+        "plugin_id": "junjiem/mcp_compat_dify_tools",
+        "plugins": {
+            "agent_strategies": null,
+            "endpoints": [
+                "group/mcp_compat_dify_tools.yaml"
+            ],
+            "models": null,
+            "tools": null
+        },
+        "privacy_options": "",
+        "privacy_policy": "PRIVACY.md",
+        "repository": "",
+        "status": "active",
+        "tags": [],
+        "type": "plugin",
+        "verification": {
+            "authorized_category": "community"
+        },
+        "version_updated_at": "2025-06-10T14:48:18Z"
+    },
+    {
         "badges": [
             "partner"
         ],
@@ -217,7 +217,7 @@
         "category": "extension",
         "icon": "plutoless/packages/convoai/_assets/icon.svg",
         "index_id": "plutoless___convoai",
-        "install_count": 16573,
+        "install_count": 16698,
         "label": {
             "en_US": "Agora Conversational AI",
             "ja_JP": "Agora Conversational AI",
@@ -257,7 +257,7 @@
         "category": "extension",
         "icon": "svcvit/packages/artifacts/_assets/icon.svg",
         "index_id": "svcvit___artifacts",
-        "install_count": 15411,
+        "install_count": 15424,
         "label": {
             "en_US": "Artifacts"
         },
@@ -296,7 +296,7 @@
         "category": "extension",
         "icon": "bikeread/packages/dify_wechat_plugin/_assets/icon.svg",
         "index_id": "bikeread___dify_wechat_plugin",
-        "install_count": 15158,
+        "install_count": 15170,
         "label": {
             "en_US": "Wechat Subscription Account",
             "ja_JP": "ウェチャットサブスクリプションアカウント",
@@ -337,7 +337,7 @@
         "category": "extension",
         "icon": "perzeuss/packages/webhook/_assets/icon.svg",
         "index_id": "perzeuss___webhook",
-        "install_count": 12922,
+        "install_count": 12931,
         "label": {
             "en_US": "Webhook",
             "pt_BR": "Webhook",
@@ -378,7 +378,7 @@
         "category": "extension",
         "icon": "langgenius/packages/slack-bot/_assets/icon.svg",
         "index_id": "langgenius___slack-bot",
-        "install_count": 12600,
+        "install_count": 12618,
         "label": {
             "en_US": "Slack Bot",
             "ja_JP": "Slack Bot",
@@ -422,7 +422,7 @@
         "category": "extension",
         "icon": "kevintsai/packages/linebot/_assets/LINE_Brand_icon.png",
         "index_id": "kevintsai___linebot",
-        "install_count": 7623,
+        "install_count": 7649,
         "label": {
             "en_US": "Line Bot",
             "ja_JP": "Line Bot",
@@ -465,7 +465,7 @@
         "category": "extension",
         "icon": "leslie2046/packages/moderation/_assets/icon.png",
         "index_id": "leslie2046___moderation",
-        "install_count": 6968,
+        "install_count": 7018,
         "label": {
             "en_US": "Moderation",
             "ja_JP": "センシティブな内容の審査",
@@ -508,7 +508,7 @@
         "category": "extension",
         "icon": "langgenius/packages/llamacloud/_assets/icon.svg",
         "index_id": "langgenius___llamacloud",
-        "install_count": 4871,
+        "install_count": 4882,
         "label": {
             "en_US": "Llamacloud",
             "ja_JP": "Llamacloud",
@@ -549,7 +549,7 @@
         "category": "extension",
         "icon": "yt-koike/packages/cron/_assets/icon.svg",
         "index_id": "yt-koike___cron",
-        "install_count": 4851,
+        "install_count": 4858,
         "label": {
             "en_US": "Cron"
         },
@@ -586,7 +586,7 @@
         "category": "extension",
         "icon": "yeuoly/packages/waifu/_assets/waifu.gif",
         "index_id": "yeuoly___waifu",
-        "install_count": 4066,
+        "install_count": 4073,
         "label": {
             "en_US": "Waifu"
         },
@@ -623,7 +623,7 @@
         "category": "extension",
         "icon": "nacos/packages/a2a_server/_assets/icon.png",
         "index_id": "nacos___a2a_server",
-        "install_count": 3441,
+        "install_count": 3454,
         "label": {
             "en_US": "A2A Server",
             "zh_Hans": "A2A Server"
@@ -665,7 +665,7 @@
         "category": "extension",
         "icon": "hjlarry/packages/draw/_assets/icon.svg",
         "index_id": "hjlarry___draw",
-        "install_count": 3166,
+        "install_count": 3173,
         "label": {
             "en_US": "draw",
             "ja_JP": "draw",
@@ -706,7 +706,7 @@
         "category": "extension",
         "icon": "anspire/packages/wecom-bot/_assets/icon.svg",
         "index_id": "anspire___wecom-bot",
-        "install_count": 3048,
+        "install_count": 3058,
         "label": {
             "en_US": "wecom-bot",
             "pt_BR": "wecom-bot",
@@ -749,7 +749,7 @@
         "category": "extension",
         "icon": "langgenius/packages/aws_bedrock_knowledge_base/_assets/icon.svg",
         "index_id": "langgenius___aws_bedrock_knowledge_base",
-        "install_count": 3043,
+        "install_count": 3057,
         "label": {
             "en_US": "Aws Bedrock Knowledge Base",
             "ja_JP": "Aws Bedrock Knowledge Base",
@@ -793,7 +793,7 @@
         "category": "extension",
         "icon": "bytedance_vikingdb/packages/vikingdb_knowledge_base/_assets/icon.svg",
         "index_id": "bytedance_vikingdb___vikingdb_knowledge_base",
-        "install_count": 2959,
+        "install_count": 2979,
         "label": {
             "en_US": "Vikingdb Knowledge Base",
             "ja_JP": "Vikingdb Knowledge Base",
@@ -836,7 +836,7 @@
         "category": "extension",
         "icon": "zoku-777/packages/dify_dsl_flowchart_export/_assets/icon.svg",
         "index_id": "zoku-777___dify_dsl_flowchart_export",
-        "install_count": 2556,
+        "install_count": 2564,
         "label": {
             "en_US": "Dify DSL Flowchart Convertor",
             "ja_JP": "DifyフローDSLフロチャート変換",
@@ -876,7 +876,7 @@
         "category": "extension",
         "icon": "langgenius/packages/neko/_assets/neko.gif",
         "index_id": "langgenius___neko",
-        "install_count": 2302,
+        "install_count": 2307,
         "label": {
             "en_US": "Neko"
         },
@@ -918,7 +918,7 @@
         "category": "extension",
         "icon": "langgenius/packages/badapple/_assets/icon.svg",
         "index_id": "langgenius___badapple",
-        "install_count": 2097,
+        "install_count": 2105,
         "label": {
             "en_US": "Bad Apple",
             "ja_JP": "Bad Apple",
@@ -962,7 +962,7 @@
         "category": "extension",
         "icon": "solaoi/packages/slack-thread-bot/_assets/icon.svg",
         "index_id": "solaoi___slack-thread-bot",
-        "install_count": 933,
+        "install_count": 940,
         "label": {
             "en_US": "Slack Thread Bot",
             "ja_JP": "Slack Thread Bot",
@@ -1004,7 +1004,7 @@
         "category": "extension",
         "icon": "qz/packages/convoai/_assets/icon.svg",
         "index_id": "qz___convoai",
-        "install_count": 899,
+        "install_count": 903,
         "label": {
             "en_US": "Agora Conversational AI",
             "ja_JP": "Agora Conversational AI",
@@ -1044,7 +1044,7 @@
         "category": "extension",
         "icon": "xcode-wu/packages/trtc_conai/_assets/icon.svg",
         "index_id": "xcode-wu___trtc_conai",
-        "install_count": 638,
+        "install_count": 646,
         "label": {
             "en_US": "Tencent RTC Conversational AI",
             "zh_Hans": "Tencent RTC AI实时对话"
@@ -1084,7 +1084,7 @@
         "category": "extension",
         "icon": "zxi2002/packages/metastudio_dify_app/_assets/icon.svg",
         "index_id": "zxi2002___metastudio_dify_app",
-        "install_count": 624,
+        "install_count": 628,
         "label": {
             "en_US": "metastudio_dify_app",
             "zh_Hans": "metastudio_dify_app"
@@ -1122,7 +1122,7 @@
         "category": "extension",
         "icon": "zix2002/packages/metastudio_dify_app/_assets/icon.svg",
         "index_id": "zix2002___metastudio_dify_app",
-        "install_count": 611,
+        "install_count": 616,
         "label": {
             "en_US": "MetaStudio Compatible Dify App",
             "zh_Hans": "MetaStudio 兼容 Dify App"
@@ -1160,7 +1160,7 @@
         "category": "extension",
         "icon": "yuyang-wu/packages/trtc_conai/_assets/icon.svg",
         "index_id": "yuyang-wu___trtc_conai",
-        "install_count": 471,
+        "install_count": 479,
         "label": {
             "en_US": "Tencent RTC Conversational AI",
             "zh_Hans": "Tencent RTC AI实时对话"
@@ -1202,7 +1202,7 @@
         "category": "extension",
         "icon": "takada-at/packages/slack-bot2/_assets/icon-bot.svg",
         "index_id": "takada-at___slack-bot2",
-        "install_count": 448,
+        "install_count": 455,
         "label": {
             "en_US": "slack-bot2",
             "ja_JP": "slack-bot2",
@@ -1243,7 +1243,7 @@
         "category": "extension",
         "icon": "suphachok/packages/line-connect/_assets/icon.svg",
         "index_id": "suphachok___line-connect",
-        "install_count": 427,
+        "install_count": 433,
         "label": {
             "en_US": "LINE Connect",
             "ja_JP": "LINE コネクト",
@@ -1284,7 +1284,7 @@
         "category": "extension",
         "icon": "yuhui0531/packages/external-knowledge-adapter/_assets/icon.svg",
         "index_id": "yuhui0531___external-knowledge-adapter",
-        "install_count": 335,
+        "install_count": 339,
         "label": {
             "en_US": "External Knowledge Adapter",
             "zh_Hans": "外部知识库适配器"
@@ -1324,7 +1324,7 @@
         "category": "extension",
         "icon": "aliyun/packages/tablestore-knowledgebase/_assets/tablestore.svg",
         "index_id": "aliyun___tablestore-knowledgebase",
-        "install_count": 196,
+        "install_count": 201,
         "label": {
             "en_US": "Tablestore Knowledgebase",
             "zh_Hans": "Tablestore Knowledgebase"
@@ -1364,7 +1364,7 @@
         "category": "extension",
         "icon": "photon-hq/packages/photon_bot/_assets/icon.svg",
         "index_id": "photon-hq___photon_bot",
-        "install_count": 161,
+        "install_count": 166,
         "label": {
             "en_US": "Photon Bot",
             "zh_Hans": "Photon 机器人"
@@ -1413,7 +1413,7 @@
         "category": "extension",
         "icon": "fr3on/packages/slack-support-agent/_assets/icon.svg",
         "index_id": "fr3on___slack-support-agent",
-        "install_count": 125,
+        "install_count": 130,
         "label": {
             "en_US": "Slack Support Agent",
             "ja_JP": "Slack Support Agent",
@@ -1462,7 +1462,7 @@
         "category": "extension",
         "icon": "nalv-ai/packages/nalv/_assets/icon.svg",
         "index_id": "nalv-ai___nalv",
-        "install_count": 91,
+        "install_count": 95,
         "label": {
             "en_US": "NALV",
             "zh_Hans": "NALV"
@@ -1502,7 +1502,7 @@
         "category": "extension",
         "icon": "qverisai/packages/qveris-mcp/_assets/icon.png",
         "index_id": "qverisai___qveris-mcp",
-        "install_count": 71,
+        "install_count": 72,
         "label": {
             "en_US": "QVeris MCP Gateway",
             "zh_Hans": "QVeris MCP 网关"
@@ -1551,7 +1551,7 @@
         "category": "extension",
         "icon": "agora/packages/convoai/_assets/icon.svg",
         "index_id": "agora___convoai",
-        "install_count": 16,
+        "install_count": 19,
         "label": {
             "en_US": "Agora Conversational AI",
             "ja_JP": "Agora Conversational AI",
